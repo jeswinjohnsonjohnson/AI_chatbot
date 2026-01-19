@@ -1,0 +1,155 @@
+text,intent,answer
+hostel cost,hostel,Hostel cost depends on room type and services included. Check the hostel fee section for details.
+scholarship deadline,scholarship,Scholarship deadlines are announced each academic year. You should apply before the closing date.
+Do you accept international students?,admission,"Yes, international applicants are welcome and may require a passport and visa documents during the process."
+When are exams scheduled?,exam_dates,Exam schedules are announced before the start of each term and posted on the student portal.
+What documents required,admission,"You usually need ID, prior academic certificates, photos, and any other documents listed in the requirement section."
+How to contact,contact,"You can contact support via email, phone, or submitting a query through the help desk portal."
+internship opportunities,placements,Internships are encouraged and opportunities are shared through the placement portal.
+When do results come?,exam_dates,Results are typically published within a few weeks after exams. Notifications are sent when they are available.
+resume workshop,placements,Training workshops are conducted to help students prepare resumes and improve interview skills.
+late fee charges,library,Late fees apply if books are returned after the due date. The charges are per day.
+ebook access,library,Digital library services provide access to ebooks and research material.
+CGPA for scholarship,scholarship,Some scholarships require maintaining a minimum CGPA during the course of study.
+How can I apply for admission?,admission,You can apply online through the admission portal by submitting the application form and required documents.
+What is the fee structure?,fees,The fee structure varies by program and semester. You can check the breakdown in the fee section of the student portal.
+Office timings,contact,Office hours are typically standard weekdays. Check the website for updated timing.
+Do international students pay more?,fees,"Yes, international students may have a different fee policy. Details are usually mentioned under international admissions."
+Do you provide placements?,placements,Placement assistance is provided through a dedicated placement cell that coordinates with companies.
+Is scholarship available?,scholarship,"Scholarships are offered based on merit, special categories, or financial need. Applications may require supporting documents."
+expense,fees,"Overall expenses depend on tuition, hostel, and materials. Budget guidelines are available for students."
+How to apply for scholarship,scholarship,You can apply for scholarships during admission or through the scholarship section with the required documents.
+How much is the course fee?,fees,Course fees depend on the type and duration of the program. You can check the estimated cost on the programs page.
+Is hostel available?,hostel,"Yes, hostel accommodation is available and applications can be submitted through the student portal."
+When is last date to apply?,admission,Application deadlines are announced for each intake. The most recent date can be viewed in the admission schedule.
+transport fee,transport,Transport fee depends on the selected route and is paid separately.
+bus service available,transport,Transport services cover major routes and require registration at the start of term.
+campus visit,contact,You can schedule a campus visit through the booking form available in the visitor section.
+Visitors in hostel,hostel,Visitors are allowed during certain hours after registering at the security desk.
+Is there any concession?,fees,Fee concessions or waivers may be offered based on merit or specific categories. You may be required to apply with supporting documents.
+management quota available,admission,Limited seats may be available under special categories. Eligibility and process may differ.
+semester fee,fees,"Yes, fees are generally charged semester-wise and details are shared during enrollment."
+Is ID card required for exam?,exam_dates,"Yes, students must carry ID cards and hall tickets to enter the exam hall."
+parking availability,transport,Parking space is available for registered vehicles with a parking pass.
+Average package,placements,The average package varies by course and hiring industry. Reports are usually published annually.
+hostel wifi,hostel,Wi-Fi is available for students staying in the hostel. Speed and usage guidelines apply.
+Can I apply without exam?,admission,Some courses allow direct admission based on merit. Check eligibility rules for your selected program.
+Is fee refundable?,fees,Some part of the fee may be refundable depending on withdrawal timelines. Refund rules are listed in the policy section.
+Reschedule exam,exam_dates,Exam rescheduling is allowed under specific valid circumstances and requires an official request.
+Is food included?,hostel,Meals are provided under the hostel mess plan and are scheduled weekly.
+How long is exam duration,exam_dates,Most exams are around 2–3 hours depending on the course requirements.
+library timing,library,The library operates during extended hours on weekdays and limited hours during weekends.
+phone number,contact,Phone support is available during office hours. You can find the contact number on the contact us page.
+what is the institution name?,institution_info,The institution name is XYZ.
+name of institution?,institution_info,The institution name is XYZ .
+name of the institution?,institution_info,The name of the institution is XYZ.
+institution?,institution_info,The institution is known as XYZ.
+institution name please?,institution_info,The institution name is XYZ.
+XYZ institution name?,institution_info,The institution is commonly called XYZ.
+XYZ meaning please,institution_info,XYZ means Technical School of Innovation.
+how to pay semester fees,fees,"You can pay your semester fees online through the student portal using UPI, net banking, or debit/credit card."
+how can I pay my fees,fees,You can pay fees securely online through the student login portal.
+how to pay my sem fees,fees,You can pay your semester fees through the online student portal using your preferred payment method.
+where do I pay the fees,fees,Fees can be paid online or at the finance office if offline payment is required.
+can I pay fees online,fees,"Yes, online fee payment is available through the student portal."
+is offline payment available,fees,Offline fee payment may be available through bank deposit or cheque at the finance office.
+do you accept card payment,fees,"Yes, the finance department accepts card payments for fee transactions."
+fee payment options,fees,"Payment options include online banking, UPI, card, or direct submission depending on availability."
+how to pay tuition fee,fees,Tuition fees can be paid through the official online fee payment portal.
+how to pay course fee,fees,Course fees should be paid online through your student login page.
+can I pay fee in installments,fees,Installment options may be available depending on university policy; contact finance office for eligibility.
+where to pay hostel fee,fees,Hostel fees can be paid along with semester fees through the same online portal.
+bank transfer for fee,fees,You may complete payment using bank transfer; ensure you upload the payment proof if required.
+fee payment receipt,fees,Receipts are generated automatically after successful online payment and can be downloaded.
+is late payment allowed,fees,Late payment may be allowed with penalty charges; please check the fee policy.
+department fees,fees,Department fees vary based on the program and specialization.
+dept fees,fees,Department fees depend on the course you are enrolled in.
+fees for department,fees,Fees for a department depend on the chosen academic program.
+how much is department fee,fees,Department fee amounts may vary; please refer to your program's fee structure.
+what is the dept fee,fees,Department fees are listed in the official fee structure.
+department course fee,fees,Course fees differ by department and program type.
+dept course fees,fees,Course fees for each department are provided in the fee brochure.
+college professor name,faculty_info,"Our faculty includes highly qualified professionals such as Dr. Anjali Menon (Computer Science), Prof. Daniel Thomas (Engineering), and Dr. Meera Suresh (Management)."
+professor details,faculty_info,"Some of our distinguished professors include Dr. Anjali Menon - PhD Computer Science, Prof. Daniel Thomas - M.Tech Engineering, and Dr. Meera Suresh - MBA and PhD Business Management."
+who are the professors,faculty_info,"The university faculty consists of experienced professors across departments including Dr. Anjali Menon (CS), Prof. Daniel Thomas (Engineering), and Dr. Meera Suresh (Business)."
+faculty list,faculty_info,"Key faculty members include Dr. Anjali Menon – Head of Computer Science, Prof. Daniel Thomas – Senior Engineering Faculty, and Dr. Meera Suresh – Director of Business Studies."
+teachers information,faculty_info,"Our teaching staff includes specialists such as Dr. Anjali Menon (AI & Data Science), Prof. Daniel Thomas (Mechanical & Robotics), and Dr. Meera Suresh (Business Strategy)."
+professor contact,faculty_info,"You may contact professors through their official institutional email; for example, anjali.menon@xyz.edu, daniel.thomas@xyz.edu, and meera.suresh@xyz.edu."
+department professor names,faculty_info,"Each department has professors like Dr. Anjali Menon (CS Dept), Prof. Daniel Thomas (Engineering Dept), and Dr. Meera Suresh (Business Dept)."
+staff details,faculty_info,"Administrative staff includes Mr. Salman Joseph (Registrar), Ms. Riya George (Finance Office), and Mr. Samuel Paul (Student Support)."
+who teaches this course,faculty_info,"Courses are typically handled by department specialists; for example, AI courses are taught by Dr. Anjali Menon and Business Strategy by Dr. Meera Suresh."
+faculty profile,faculty_info,"Faculty profiles include qualifications, publications, and achievements. For example, Dr. Anjali Menon has published in multiple AI research journals."
+professors in computer science,faculty_info,"The Computer Science department includes faculty like Dr. Anjali Menon (AI), Mr. Arjun Kumar (Networking), and Mrs. Leena Roy (Programming)."
+HOD name,faculty_info,"The Head of Department is Dr. Anjali Menon for Computer Science, and Prof. Daniel Thomas for Engineering."
+principal name,faculty_info,The Principal of the institution is Dr. Naveen Radhakrishnan.
+dean name,faculty_info,The Academic Dean is Dr. Meera Suresh.
+director name,faculty_info,The campus director is Mr. Samuel Paul.
+what qualification required for teachers,faculty_info,University teachers generally require postgraduate degrees and teaching certifications.
+what qualifications are required for teachers,faculty_info,A minimum postgraduate degree along with teaching certification is usually required.
+qualification needed for teachers,faculty_info,Teachers typically must have relevant degrees such as Master's or PhD depending on the subject.
+teacher qualification requirements,faculty_info,Qualification requirements differ by department; most require a Master's or higher.
+minimum qualification for professors,faculty_info,Universities often require a PhD or equivalent research experience for professor roles.
+minimum qualification for teachers,faculty_info,A postgraduate degree and relevant training are required for teaching positions.
+qualification to become a teacher,faculty_info,"To become a university teacher, postgraduate education and subject specialization are required."
+name,university_name,The name of the university is XYZ University.
+uni name,university_name,The name of the university is XYZ University.
+name of uni,university_name,The name of the university is XYZ University.
+name university,university_name,The name of the university is XYZ University.
+university name,university_name,The name of the university is XYZ University.
+what is the uni name,university_name,The name of the university is XYZ University.
+what's your uni name,university_name,The name of the university is XYZ University.
+what is your university name,university_name,The name of the university is XYZ University.
+which university is this,university_name,This is XYZ University.
+official name of university,university_name,The official name of the university is XYZ University.
+good morning,greeting,"Hi! Ask me about admissions, fees, hostel, placements, exams, scholarships, transport, or contact details."
+good evening,greeting,"Hi! Ask me about admissions, fees, hostel, placements, exams, scholarships, transport, or contact details."
+good afternoon,greeting,"Hi! Ask me about admissions, fees, hostel, placements, exams, scholarships, transport, or contact details."
+class schedule,class_schedule,Class schedules are available on the student portal under the timetable section.
+class timetable,class_schedule,You can view your class timetable in the student portal.
+lecture schedule,class_schedule,Lecture schedules are published on the student portal in the timetable section.
+weekly timetable,class_schedule,Weekly timetables are available on the student portal.
+where can i see my timetable,class_schedule,You can see your timetable in the student portal under Timetable/Class Schedule.
+when do classes start,class_schedule,Class start dates and schedules are announced before each semester on the student portal.
+timetable for this semester,class_schedule,Semester timetables are available in the student portal timetable section.
+class sdchule,class_schedule,Class schedules are available on the student portal under the timetable section.
+today class schedule,class_schedule,Please check the student portal timetable section for today’s class schedule.
+how to get library card,library_card,Library cards are issued at the library counter after registration.
+library card apply,library_card,You can apply for a library card at the library desk by submitting your student ID.
+lost my library card,library_card,You can request a replacement library card at the library counter.
+replace library card,library_card,Library card replacement can be requested at the library desk.
+library membership,library_card,Library membership is activated when you register and collect your library card.
+exam hall ticket,exam_hall_ticket,Hall tickets are usually available on the student portal before exams. Download and print it.
+how to download hall ticket,exam_hall_ticket,You can download your hall ticket from the student portal under Exams/Hall Ticket.
+hall ticket download,exam_hall_ticket,Hall tickets can be downloaded from the student portal under the exams section.
+what is passing mark,exam_passing,Passing marks depend on the course rules. Check the exam regulations or course handbook.
+passing marks,exam_passing,Passing marks vary by course and are stated in the exam regulations.
+how to apply for revaluation,revaluation,Revaluation requests can be submitted through the exam portal within the announced deadline.
+revaluation process,revaluation,You can apply for revaluation via the student portal under Results/Revaluation.
+results announcement date,results,Results are typically published within a few weeks after exams. Notifications are sent when available.
+when will results come,results,Results are usually released within a few weeks after exams. Check the student portal for updates.
+how to check my results,results,You can check results in the student portal under Results.
+result recheck process,results,Recheck/revaluation options are available via the student portal under Results.
+semester results date,results,Semester result dates are announced after exams. Please check the portal for the latest update.
+tell me a joke,unknown,"I can help with university-related questions such as admissions, fees, hostel, exams, placements, and scholarships."
+what is the weather today,unknown,"I can help with university-related questions. Please ask about admissions, fees, hostel, exams, or scholarships."
+who is messi,unknown,"I can help with university-related questions such as admissions, fees, hostel, exams, placements, and scholarships."
+what departments are there,departments,"We offer the following departments/programs: CSE, ECE, Mechanical, Civil, EEE, Management. Which one would you like details about?"
+list of departments,departments,"We offer departments/programs such as CSE, ECE, Mechanical, Civil, EEE, and Management."
+available departments,departments,"Available departments include CSE, ECE, Mechanical, Civil, EEE, and Management."
+available courses,departments,"We offer courses/programs across departments like CSE, ECE, Mechanical, Civil, EEE, and Management."
+what programs do you offer,departments,"Programs offered include CSE, ECE, Mechanical, Civil, EEE, and Management."
+branches in the college,departments,"Branches/departments available: CSE, ECE, Mechanical, Civil, EEE, Management."
+show all branches,departments,"Branches available: CSE, ECE, Mechanical, Civil, EEE, Management."
+courses offered,departments,"Courses are offered under CSE, ECE, Mechanical, Civil, EEE, and Management departments."
+cse,department_details,"Computer Science Engineering (CSE) offers courses in programming, AI, data science, and software development."
+ece,department_details,"Electronics and Communication Engineering (ECE) focuses on electronics, communication systems, and embedded technologies."
+mechanical,department_details,"Mechanical Engineering covers design, manufacturing, thermodynamics, and automation."
+civil,department_details,"Civil Engineering focuses on construction, structural design, and infrastructure development."
+eee,department_details,"Electrical and Electronics Engineering covers power systems, control systems, and electrical machines."
+management,department_details,"Management studies include business administration, finance, marketing, and human resources."
+student,student_info,"Students can access timetable, attendance, results, fees, and announcements through the student portal."
+students,student_info,"Students can access timetable, attendance, results, fees, and announcements through the student portal."
+student portal,student_info,"The student portal provides access to timetable, attendance, exam details, results, and fee payments."
+student services,student_info,"Student services include academic support, counseling, library services, and placement guidance."
+student support,student_info,"Student support is available through the student affairs office and the help desk portal."
+
