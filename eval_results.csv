@@ -1,168 +1,1001 @@
 query,expected_intent,pred_intent,confidence,latency_ms,intent_correct,answer_keyword,answer_contains_keyword,answer
-hostel cost,hostel,hostel,1.0,694.91,True,,True,Hostel cost depends on room type and services included. Check the hostel fee section for details.
-scholarship deadline,scholarship,scholarship,1.0,8.61,True,,True,Scholarship deadlines are announced each academic year. You should apply before the closing date.
-Do you accept international students?,admission,admission,1.0,180.65,True,,True,"Yes, international applicants are welcome and may require a passport and visa documents during the process."
-When are exams scheduled?,exam_dates,exam_dates,1.0,176.11,True,,True,Exam schedules are announced before the start of each term and posted on the student portal.
-What documents required,admission,admission,1.0,172.97,True,,True,"You usually need ID, prior academic certificates, photos, and any other documents listed in the requirement section."
-How to contact,contact,contact,1.0,8.62,True,,True,"You can contact support via email, phone, or submitting a query through the help desk portal."
-internship opportunities,placements,placements,1.0,7.77,True,,True,Internships are encouraged and opportunities are shared through the placement portal.
-When do results come?,exam_dates,exam_dates,1.0,9.28,True,,True,Results are typically published within a few weeks after exams. Notifications are sent when they are available.
-resume workshop,placements,placements,1.0,7.92,True,,True,Training workshops are conducted to help students prepare resumes and improve interview skills.
-late fee charges,library,library,1.0,5.76,True,,True,Late fees apply if books are returned after the due date. The charges are per day.
-ebook access,library,library,1.0,5.24,True,,True,Digital library services provide access to ebooks and research material.
-CGPA for scholarship,scholarship,scholarship,1.0,5.81,True,,True,Some scholarships require maintaining a minimum CGPA during the course of study.
-How can I apply for admission?,admission,admission,1.0,180.04,True,,True,You can apply online through the admission portal by submitting the application form and required documents.
-What is the fee structure?,fees,fees,1.0,10.32,True,,True,The fee structure varies by program and semester. You can check the breakdown in the fee section of the student portal.
-Office timings,contact,contact,1.0,8.39,True,,True,Office hours are typically standard weekdays. Check the website for updated timing.
-Do international students pay more?,fees,fees,1.0,6.19,True,,True,"Yes, international students may have a different fee policy. Details are usually mentioned under international admissions."
-Do you provide placements?,placements,placements,1.0,5.75,True,,True,Placement assistance is provided through a dedicated placement cell that coordinates with companies.
-Is scholarship available?,scholarship,scholarship,1.0,5.15,True,,True,"Scholarships are offered based on merit, special categories, or financial need. Applications may require supporting documents."
-expense,fees,fees,1.0,308.7,True,,True,"Overall expenses depend on tuition, hostel, and materials. Budget guidelines are available for students."
-How to apply for scholarship,scholarship,scholarship,1.0,10.07,True,,True,You can apply for scholarships during admission or through the scholarship section with the required documents.
-How much is the course fee?,fees,fees,1.0,10.54,True,,True,Course fees depend on the type and duration of the program. You can check the estimated cost on the programs page.
-Is hostel available?,hostel,hostel,1.0,7.96,True,,True,"Yes, hostel accommodation is available and applications can be submitted through the student portal."
-When is last date to apply?,admission,admission,1.0,5.54,True,,True,Application deadlines are announced for each intake. The most recent date can be viewed in the admission schedule.
-transport fee,transport,transport,1.0,5.21,True,,True,Transport fee depends on the selected route and is paid separately.
-bus service available,transport,transport,1.0,5.32,True,,True,Transport services cover major routes and require registration at the start of term.
-campus visit,contact,contact,1.0,5.11,True,,True,You can schedule a campus visit through the booking form available in the visitor section.
-Visitors in hostel,hostel,hostel,1.0,4.89,True,,True,Visitors are allowed during certain hours after registering at the security desk.
-Is there any concession?,fees,fees,1.0,5.31,True,,True,Fee concessions or waivers may be offered based on merit or specific categories. You may be required to apply with supporting documents.
-management quota available,admission,admission,1.0,5.34,True,,True,Limited seats may be available under special categories. Eligibility and process may differ.
-semester fee,fees,fees,1.0,4.96,True,,True,"Yes, fees are generally charged semester-wise and details are shared during enrollment."
-Is ID card required for exam?,exam_dates,exam_dates,1.0,5.66,True,,True,"Yes, students must carry ID cards and hall tickets to enter the exam hall."
-parking availability,transport,transport,1.0,5.12,True,,True,Parking space is available for registered vehicles with a parking pass.
-Average package,placements,placements,1.0,5.16,True,,True,The average package varies by course and hiring industry. Reports are usually published annually.
-hostel wifi,hostel,hostel,1.0,5.04,True,,True,Wi-Fi is available for students staying in the hostel. Speed and usage guidelines apply.
-Can I apply without exam?,admission,admission,1.0,5.54,True,,True,Some courses allow direct admission based on merit. Check eligibility rules for your selected program.
-Is fee refundable?,fees,fees,1.0,5.5,True,,True,Some part of the fee may be refundable depending on withdrawal timelines. Refund rules are listed in the policy section.
-Reschedule exam,exam_dates,exam_dates,1.0,5.18,True,,True,Exam rescheduling is allowed under specific valid circumstances and requires an official request.
-Is food included?,hostel,hostel,1.0,5.03,True,,True,Meals are provided under the hostel mess plan and are scheduled weekly.
-How long is exam duration,exam_dates,exam_dates,1.0,5.49,True,,True,Most exams are around 2–3 hours depending on the course requirements.
-library timing,library,library,1.0,5.15,True,,True,The library operates during extended hours on weekdays and limited hours during weekends.
-phone number,contact,contact,1.0,5.0,True,,True,Phone support is available during office hours. You can find the contact number on the contact us page.
-what is the institution name?,institution_info,institution_info,1.0,5.23,True,,True,The institution name is XYZ.
-name of institution?,institution_info,institution_info,1.0,5.25,True,,True,The institution name is XYZ .
-name of the institution?,institution_info,institution_info,1.0,5.47,True,,True,The name of the institution is XYZ.
-institution?,institution_info,institution_info,1.0,5.19,True,,True,The institution is known as XYZ.
-institution name please?,institution_info,institution_info,1.0,5.25,True,,True,The institution name is XYZ.
-XYZ institution name?,institution_info,institution_info,1.0,5.39,True,,True,The institution is commonly called XYZ.
-XYZ meaning please,institution_info,institution_info,1.0,5.42,True,,True,XYZ means Technical School of Innovation.
-how to pay semester fees,fees,fees,1.0,5.41,True,,True,"You can pay your semester fees online through the student portal using UPI, net banking, or debit/credit card."
-how can I pay my fees,fees,fees,1.0,5.56,True,,True,You can pay fees securely online through the student login portal.
-how to pay my sem fees,fees,fees,1.0,144.48,True,,True,You can pay your semester fees through the online student portal using your preferred payment method.
-where do I pay the fees,fees,fees,1.0,10.85,True,,True,Fees can be paid online or at the finance office if offline payment is required.
-can I pay fees online,fees,fees,1.0,9.52,True,,True,"Yes, online fee payment is available through the student portal."
-is offline payment available,fees,fees,1.0,5.91,True,,True,Offline fee payment may be available through bank deposit or cheque at the finance office.
-do you accept card payment,fees,fees,1.0,5.72,True,,True,"Yes, the finance department accepts card payments for fee transactions."
-fee payment options,fees,fees,1.0,5.52,True,,True,"Payment options include online banking, UPI, card, or direct submission depending on availability."
-how to pay tuition fee,fees,fees,1.0,5.65,True,,True,Tuition fees can be paid through the official online fee payment portal.
-how to pay course fee,fees,fees,1.0,5.35,True,,True,Course fees should be paid online through your student login page.
-can I pay fee in installments,fees,fees,1.0,5.78,True,,True,Installment options may be available depending on university policy; contact finance office for eligibility.
-where to pay hostel fee,fees,fees,1.0,5.47,True,,True,Hostel fees can be paid along with semester fees through the same online portal.
-bank transfer for fee,fees,fees,1.0,5.4,True,,True,You may complete payment using bank transfer; ensure you upload the payment proof if required.
-fee payment receipt,fees,fees,1.0,5.33,True,,True,Receipts are generated automatically after successful online payment and can be downloaded.
-is late payment allowed,fees,fees,1.0,5.21,True,,True,Late payment may be allowed with penalty charges; please check the fee policy.
-department fees,fees,fees,1.0,5.16,True,,True,Department fees vary based on the program and specialization.
-dept fees,fees,fees,1.0,4.96,True,,True,Department fees depend on the course you are enrolled in.
-fees for department,fees,fees,1.0,5.22,True,,True,Fees for a department depend on the chosen academic program.
-how much is department fee,fees,fees,1.0,5.33,True,,True,Department fee amounts may vary; please refer to your program's fee structure.
-what is the dept fee,fees,fees,1.0,5.35,True,,True,Department fees are listed in the official fee structure.
-department course fee,fees,fees,1.0,5.26,True,,True,Course fees differ by department and program type.
-dept course fees,fees,fees,1.0,5.22,True,,True,Course fees for each department are provided in the fee brochure.
-college professor name,faculty_info,faculty_info,1.0,5.21,True,,True,"Our faculty includes highly qualified professionals such as Dr. Anjali Menon (Computer Science), Prof. Daniel Thomas (Engineering), and Dr. Meera Suresh (Management)."
-professor details,faculty_info,faculty_info,1.0,5.06,True,,True,"Some of our distinguished professors include Dr. Anjali Menon - PhD Computer Science, Prof. Daniel Thomas - M.Tech Engineering, and Dr. Meera Suresh - MBA and PhD Business Management."
-who are the professors,faculty_info,faculty_info,1.0,5.41,True,,True,"The university faculty consists of experienced professors across departments including Dr. Anjali Menon (CS), Prof. Daniel Thomas (Engineering), and Dr. Meera Suresh (Business)."
-faculty list,faculty_info,faculty_info,1.0,5.11,True,,True,"Key faculty members include Dr. Anjali Menon – Head of Computer Science, Prof. Daniel Thomas – Senior Engineering Faculty, and Dr. Meera Suresh – Director of Business Studies."
-teachers information,faculty_info,faculty_info,1.0,5.12,True,,True,"Our teaching staff includes specialists such as Dr. Anjali Menon (AI & Data Science), Prof. Daniel Thomas (Mechanical & Robotics), and Dr. Meera Suresh (Business Strategy)."
-professor contact,faculty_info,faculty_info,1.0,5.07,True,,True,"You may contact professors through their official institutional email; for example, anjali.menon@xyz.edu, daniel.thomas@xyz.edu, and meera.suresh@xyz.edu."
-department professor names,faculty_info,faculty_info,1.0,5.19,True,,True,"Each department has professors like Dr. Anjali Menon (CS Dept), Prof. Daniel Thomas (Engineering Dept), and Dr. Meera Suresh (Business Dept)."
-staff details,faculty_info,faculty_info,1.0,5.22,True,,True,"Administrative staff includes Mr. Salman Joseph (Registrar), Ms. Riya George (Finance Office), and Mr. Samuel Paul (Student Support)."
-who teaches this course,faculty_info,faculty_info,1.0,5.51,True,,True,"Courses are typically handled by department specialists; for example, AI courses are taught by Dr. Anjali Menon and Business Strategy by Dr. Meera Suresh."
-faculty profile,faculty_info,faculty_info,1.0,4.98,True,,True,"Faculty profiles include qualifications, publications, and achievements. For example, Dr. Anjali Menon has published in multiple AI research journals."
-professors in computer science,faculty_info,faculty_info,1.0,5.21,True,,True,"The Computer Science department includes faculty like Dr. Anjali Menon (AI), Mr. Arjun Kumar (Networking), and Mrs. Leena Roy (Programming)."
-HOD name,faculty_info,faculty_info,1.0,5.19,True,,True,"The Head of Department is Dr. Anjali Menon for Computer Science, and Prof. Daniel Thomas for Engineering."
-principal name,faculty_info,faculty_info,1.0,5.08,True,,True,The Principal of the institution is Dr. Naveen Radhakrishnan.
-dean name,faculty_info,faculty_info,1.0,5.0,True,,True,The Academic Dean is Dr. Meera Suresh.
-director name,faculty_info,faculty_info,1.0,5.0,True,,True,The campus director is Mr. Samuel Paul.
-what qualification required for teachers,faculty_info,faculty_info,1.0,5.51,True,,True,University teachers generally require postgraduate degrees and teaching certifications.
-what qualifications are required for teachers,faculty_info,faculty_info,1.0,5.65,True,,True,A minimum postgraduate degree along with teaching certification is usually required.
-qualification needed for teachers,faculty_info,faculty_info,1.0,5.18,True,,True,Teachers typically must have relevant degrees such as Master's or PhD depending on the subject.
-teacher qualification requirements,faculty_info,faculty_info,1.0,5.15,True,,True,Qualification requirements differ by department; most require a Master's or higher.
-minimum qualification for professors,faculty_info,faculty_info,1.0,5.36,True,,True,Universities often require a PhD or equivalent research experience for professor roles.
-minimum qualification for teachers,faculty_info,faculty_info,1.0,5.16,True,,True,A postgraduate degree and relevant training are required for teaching positions.
-qualification to become a teacher,faculty_info,faculty_info,1.0,5.37,True,,True,"To become a university teacher, postgraduate education and subject specialization are required."
-name,university_name,university_name,1.0,5.07,True,,True,The name of the university is XYZ University.
-uni name,university_name,university_name,1.0,5.21,True,,True,The name of the university is XYZ University.
-name of uni,university_name,university_name,1.0,5.15,True,,True,The name of the university is XYZ University.
-name university,university_name,university_name,1.0,5.19,True,,True,The name of the university is XYZ University.
-university name,university_name,university_name,1.0,5.1,True,,True,The name of the university is XYZ University.
-what is the uni name,university_name,university_name,1.0,5.46,True,,True,The name of the university is XYZ University.
-what's your uni name,university_name,university_name,1.0,5.51,True,,True,The name of the university is XYZ University.
-what is your university name,university_name,university_name,1.0,5.46,True,,True,The name of the university is XYZ University.
-which university is this,university_name,university_name,1.0,5.32,True,,True,This is XYZ University.
-official name of university,university_name,university_name,1.0,5.22,True,,True,The official name of the university is XYZ University.
-good morning,greeting,greeting,1.0,5.0,True,,True,"Hi! Ask me about admissions, fees, hostel, placements, exams, scholarships, transport, or contact details."
-good evening,greeting,greeting,1.0,5.14,True,,True,"Hi! Ask me about admissions, fees, hostel, placements, exams, scholarships, transport, or contact details."
-good afternoon,greeting,greeting,1.0,5.14,True,,True,"Hi! Ask me about admissions, fees, hostel, placements, exams, scholarships, transport, or contact details."
-class schedule,class_schedule,class_schedule,1.0,4.99,True,,True,Class schedules are available on the student portal under the timetable section.
-class timetable,class_schedule,class_schedule,1.0,5.11,True,,True,You can view your class timetable in the student portal.
-lecture schedule,class_schedule,class_schedule,1.0,4.91,True,,True,Lecture schedules are published on the student portal in the timetable section.
-weekly timetable,class_schedule,class_schedule,1.0,5.0,True,,True,Weekly timetables are available on the student portal.
-where can i see my timetable,class_schedule,class_schedule,1.0,5.66,True,,True,You can see your timetable in the student portal under Timetable/Class Schedule.
-when do classes start,class_schedule,class_schedule,1.0,5.26,True,,True,Class start dates and schedules are announced before each semester on the student portal.
-timetable for this semester,class_schedule,class_schedule,1.0,4.97,True,,True,Semester timetables are available in the student portal timetable section.
-class sdchule,class_schedule,class_schedule,1.0,5.02,True,,True,Class schedules are available on the student portal under the timetable section.
-today class schedule,class_schedule,class_schedule,1.0,5.19,True,,True,Please check the student portal timetable section for today’s class schedule.
-how to get library card,library_card,library_card,1.0,5.44,True,,True,Library cards are issued at the library counter after registration.
-library card apply,library_card,library_card,1.0,5.3,True,,True,You can apply for a library card at the library desk by submitting your student ID.
-lost my library card,library_card,library_card,1.0,5.26,True,,True,You can request a replacement library card at the library counter.
-replace library card,library_card,library_card,1.0,5.06,True,,True,Library card replacement can be requested at the library desk.
-library membership,library_card,library_card,1.0,4.92,True,,True,Library membership is activated when you register and collect your library card.
-exam hall ticket,exam_hall_ticket,exam_hall_ticket,1.0,5.07,True,,True,Hall tickets are usually available on the student portal before exams. Download and print it.
-how to download hall ticket,exam_hall_ticket,exam_hall_ticket,1.0,5.45,True,,True,You can download your hall ticket from the student portal under Exams/Hall Ticket.
-hall ticket download,exam_hall_ticket,exam_hall_ticket,1.0,5.2,True,,True,Hall tickets can be downloaded from the student portal under the exams section.
-what is passing mark,exam_passing,exam_passing,1.0,5.21,True,,True,Passing marks depend on the course rules. Check the exam regulations or course handbook.
-passing marks,exam_passing,exam_passing,1.0,5.17,True,,True,Passing marks vary by course and are stated in the exam regulations.
-how to apply for revaluation,revaluation,revaluation,1.0,5.71,True,,True,Revaluation requests can be submitted through the exam portal within the announced deadline.
-revaluation process,revaluation,revaluation,1.0,5.28,True,,True,You can apply for revaluation via the student portal under Results/Revaluation.
-results announcement date,results,results,1.0,5.24,True,,True,Results are typically published within a few weeks after exams. Notifications are sent when available.
-when will results come,results,results,1.0,5.19,True,,True,Results are usually released within a few weeks after exams. Check the student portal for updates.
-how to check my results,results,results,1.0,5.4,True,,True,You can check results in the student portal under Results.
-result recheck process,results,results,1.0,5.35,True,,True,Recheck/revaluation options are available via the student portal under Results.
-semester results date,results,results,1.0,5.28,True,,True,Semester result dates are announced after exams. Please check the portal for the latest update.
-tell me a joke,unknown,unknown,1.0,10.54,True,,True,"I can help with university-related questions such as admissions, fees, hostel, exams, placements, and scholarships."
-what is the weather today,unknown,unknown,1.0,10.64,True,,True,"I can help with university-related questions. Please ask about admissions, fees, hostel, exams, or scholarships."
-who is messi,unknown,unknown,1.0,10.21,True,,True,"I can help with university-related questions such as admissions, fees, hostel, exams, placements, and scholarships."
-what departments are there,departments,departments,1.0,5.32,True,,True,"We offer the following departments/programs: CSE, ECE, Mechanical, Civil, EEE, Management. Which one would you like details about?"
+Can you tell me hostel cost??,hostel,hostel,1.0,34.71,True,,True,Hostel cost depends on room type and services included. Check the hostel fee section for details.
+Could you explain scholarship deadline??,scholarship,scholarship,1.0,29.74,True,,True,Scholarship deadlines are announced each academic year. You should apply before the closing date.
+Please tell me Do you accept international students.,admission,admission,1.0,25.25,True,,True,"Yes, international applicants are welcome and may require a passport and visa documents during the process."
+Can you tell me When are exams scheduled??,exam_dates,exam_dates,1.0,10.18,True,,True,Exam schedules are announced before the start of each term and posted on the student portal.
+What documents required?,admission,admission,1.0,22.43,True,,True,"You usually need ID, prior academic certificates, photos, and any other documents listed in the requirement section."
+I want to know How to contact.?,contact,contact,1.0,20.53,True,,True,"You can contact support via email, phone, or submitting a query through the help desk portal."
+internship opportunities?,placements,placements,1.0,19.79,True,,True,Internships are encouraged and opportunities are shared through the placement portal.
+What about When do results come??,exam_dates,exam_dates,1.0,8.31,True,,True,Results are typically published within a few weeks after exams. Notifications are sent when they are available.
+Could you explain resume workshop?,placements,placements,1.0,7.91,True,,True,Training workshops are conducted to help students prepare resumes and improve interview skills.
+late fee charges,library,library,1.0,7.46,True,,True,Late fees apply if books are returned after the due date. The charges are per day.
+Please tell me ebook access.,library,library,1.0,5.89,True,,True,Digital library services provide access to ebooks and research material.
+Help me with CGPA for scholarship.?,scholarship,scholarship,1.0,5.93,True,,True,Some scholarships require maintaining a minimum CGPA during the course of study.
+I want to know How can I apply for admission.,admission,admission,1.0,200.46,True,,True,You can apply online through the admission portal by submitting the application form and required documents.
+Help me with What is the fee structure.?,fees,fees,1.0,7.49,True,,True,The fee structure varies by program and semester. You can check the breakdown in the fee section of the student portal.
+What about Office timings??,contact,contact,1.0,6.26,True,,True,Office hours are typically standard weekdays. Check the website for updated timing.
+Help me with Do international students pay more.,fees,fees,1.0,6.57,True,,True,"Yes, international students may have a different fee policy. Details are usually mentioned under international admissions."
+Do you provide placements,placements,placements,1.0,6.23,True,,True,Placement assistance is provided through a dedicated placement cell that coordinates with companies.
+Can you tell me Is scholarship available?,scholarship,scholarship,1.0,6.48,True,,True,"Scholarships are offered based on merit, special categories, or financial need. Applications may require supporting documents."
+What about expense??,fees,fees,1.0,5.45,True,,True,"Overall expenses depend on tuition, hostel, and materials. Budget guidelines are available for students."
+Could you explain How to apply for scholarship?,scholarship,scholarship,1.0,5.69,True,,True,You can apply for scholarships during admission or through the scholarship section with the required documents.
+Help me with How much is the course fee.?,fees,fees,1.0,18.65,True,,True,Course fees depend on the type and duration of the program. You can check the estimated cost on the programs page.
+Can you tell me Is hostel available??,hostel,hostel,1.0,6.56,True,,True,"Yes, hostel accommodation is available and applications can be submitted through the student portal."
+I want to know When is last date to apply.,admission,admission,1.0,5.65,True,,True,Application deadlines are announced for each intake. The most recent date can be viewed in the admission schedule.
+Can you tell me transport fee?,transport,transport,1.0,5.81,True,,True,Transport fee depends on the selected route and is paid separately.
+Can you tell me bus service available??,transport,transport,1.0,5.71,True,,True,Transport services cover major routes and require registration at the start of term.
+May I know campus visit?,contact,contact,1.0,5.53,True,,True,You can schedule a campus visit through the booking form available in the visitor section.
+Help me with Visitors in hostel.?,hostel,hostel,1.0,5.53,True,,True,Visitors are allowed during certain hours after registering at the security desk.
+Help me with Is there any concession.?,fees,fees,1.0,5.8,True,,True,Fee concessions or waivers may be offered based on merit or specific categories. You may be required to apply with supporting documents.
+Could you explain management quota available?,admission,admission,1.0,5.49,True,,True,Limited seats may be available under special categories. Eligibility and process may differ.
+Can you tell me semester fee?,fees,fees,1.0,5.46,True,,True,"Yes, fees are generally charged semester-wise and details are shared during enrollment."
+Please tell me Is ID card required for exam.?,exam_dates,exam_dates,1.0,5.84,True,,True,"Yes, students must carry ID cards and hall tickets to enter the exam hall."
+I want to know parking availability.?,transport,transport,1.0,5.69,True,,True,Parking space is available for registered vehicles with a parking pass.
+What about Average package??,placements,placements,1.0,18.74,True,,True,The average package varies by course and hiring industry. Reports are usually published annually.
+I want to know hostel wifi.,hostel,hostel,1.0,6.72,True,,True,Wi-Fi is available for students staying in the hostel. Speed and usage guidelines apply.
+Can I apply without exam?,admission,admission,1.0,5.49,True,,True,Some courses allow direct admission based on merit. Check eligibility rules for your selected program.
+Is fee refundable,fees,fees,1.0,5.47,True,,True,Some part of the fee may be refundable depending on withdrawal timelines. Refund rules are listed in the policy section.
+What about Reschedule exam??,exam_dates,exam_dates,1.0,5.52,True,,True,Exam rescheduling is allowed under specific valid circumstances and requires an official request.
+I want to know Is food included.,hostel,hostel,1.0,5.63,True,,True,Meals are provided under the hostel mess plan and are scheduled weekly.
+Help me with How long is exam duration.?,exam_dates,exam_dates,1.0,5.76,True,,True,Most exams are around 2–3 hours depending on the course requirements.
+May I know library timing??,library,library,1.0,5.47,True,,True,The library operates during extended hours on weekdays and limited hours during weekends.
+May I know phone number??,contact,contact,1.0,5.35,True,,True,Phone support is available during office hours. You can find the contact number on the contact us page.
+Please tell me what is the institution name.?,institution_info,institution_info,1.0,5.89,True,,True,The institution name is XYZ.
+Could you explain name of institution?,institution_info,institution_info,1.0,5.85,True,,True,The institution name is XYZ .
+What about name of the institution?,institution_info,institution_info,1.0,5.72,True,,True,The name of the institution is XYZ.
+What about institution??,institution_info,institution_info,1.0,5.19,True,,True,The institution is known as XYZ.
+Please tell me institution name please.?,institution_info,institution_info,1.0,5.61,True,,True,The institution name is XYZ.
+Can you tell me XYZ institution name?,institution_info,institution_info,1.0,5.86,True,,True,The institution is commonly called XYZ.
+Can you tell me XYZ meaning please??,institution_info,institution_info,1.0,5.63,True,,True,XYZ means Technical School of Innovation.
+Please tell me how to pay semester fees.,fees,fees,1.0,5.7,True,,True,"You can pay your semester fees online through the student portal using UPI, net banking, or debit/credit card."
+What about how can I pay my fees??,fees,fees,1.0,5.76,True,,True,You can pay fees securely online through the student login portal.
+What about how to pay my sem fees??,fees,fees,1.0,6.05,True,,True,You can pay your semester fees through the online student portal using your preferred payment method.
+May I know where do I pay the fees??,fees,fees,1.0,5.9,True,,True,Fees can be paid online or at the finance office if offline payment is required.
+can I pay fees online,fees,fees,1.0,5.45,True,,True,"Yes, online fee payment is available through the student portal."
+Can you tell me is offline payment available?,fees,fees,1.0,5.84,True,,True,Offline fee payment may be available through bank deposit or cheque at the finance office.
+Could you explain do you accept card payment?,fees,fees,1.0,5.8,True,,True,"Yes, the finance department accepts card payments for fee transactions."
+Help me with fee payment options.?,fees,fees,1.0,5.68,True,,True,"Payment options include online banking, UPI, card, or direct submission depending on availability."
+What about how to pay tuition fee??,fees,fees,1.0,5.7,True,,True,Tuition fees can be paid through the official online fee payment portal.
+how to pay course fee,fees,fees,1.0,5.34,True,,True,Course fees should be paid online through your student login page.
+Could you explain can I pay fee in installments?,fees,fees,1.0,5.36,True,,True,Installment options may be available depending on university policy; contact finance office for eligibility.
+Please tell me where to pay hostel fee.?,fees,fees,1.0,5.67,True,,True,Hostel fees can be paid along with semester fees through the same online portal.
+Can you tell me bank transfer for fee?,fees,fees,1.0,5.56,True,,True,You may complete payment using bank transfer; ensure you upload the payment proof if required.
+Could you explain fee payment receipt?,fees,fees,1.0,5.59,True,,True,Receipts are generated automatically after successful online payment and can be downloaded.
+I want to know is late payment allowed.?,fees,fees,1.0,5.71,True,,True,Late payment may be allowed with penalty charges; please check the fee policy.
+Please tell me department fees.?,fees,fees,1.0,5.44,True,,True,Department fees vary based on the program and specialization.
+dept fees?,fees,fees,1.0,5.16,True,,True,Department fees depend on the course you are enrolled in.
+May I know fees for department??,fees,fees,1.0,5.38,True,,True,Fees for a department depend on the chosen academic program.
+Help me with how much is department fee.,fees,fees,1.0,5.7,True,,True,Department fee amounts may vary; please refer to your program's fee structure.
+Could you explain what is the dept fee??,fees,fees,1.0,5.67,True,,True,Department fees are listed in the official fee structure.
+I want to know department course fee.,fees,fees,1.0,5.49,True,,True,Course fees differ by department and program type.
+Can you tell me dept course fees??,fees,fees,1.0,5.58,True,,True,Course fees for each department are provided in the fee brochure.
+May I know college professor name?,faculty_info,faculty_info,1.0,5.54,True,,True,"Our faculty includes highly qualified professionals such as Dr. Anjali Menon (Computer Science), Prof. Daniel Thomas (Engineering), and Dr. Meera Suresh (Management)."
+Please tell me professor details.?,faculty_info,faculty_info,1.0,5.4,True,,True,"Some of our distinguished professors include Dr. Anjali Menon - PhD Computer Science, Prof. Daniel Thomas - M.Tech Engineering, and Dr. Meera Suresh - MBA and PhD Business Management."
+May I know who are the professors?,faculty_info,faculty_info,1.0,5.66,True,,True,"The university faculty consists of experienced professors across departments including Dr. Anjali Menon (CS), Prof. Daniel Thomas (Engineering), and Dr. Meera Suresh (Business)."
+Please tell me faculty list.?,faculty_info,faculty_info,1.0,5.22,True,,True,"Key faculty members include Dr. Anjali Menon – Head of Computer Science, Prof. Daniel Thomas – Senior Engineering Faculty, and Dr. Meera Suresh – Director of Business Studies."
+What about teachers information?,faculty_info,faculty_info,1.0,5.36,True,,True,"Our teaching staff includes specialists such as Dr. Anjali Menon (AI & Data Science), Prof. Daniel Thomas (Mechanical & Robotics), and Dr. Meera Suresh (Business Strategy)."
+I want to know professor contact.,faculty_info,faculty_info,1.0,5.61,True,,True,"You may contact professors through their official institutional email; for example, anjali.menon@xyz.edu, daniel.thomas@xyz.edu, and meera.suresh@xyz.edu."
+What about department professor names?,faculty_info,faculty_info,1.0,5.41,True,,True,"Each department has professors like Dr. Anjali Menon (CS Dept), Prof. Daniel Thomas (Engineering Dept), and Dr. Meera Suresh (Business Dept)."
+Help me with staff details.?,faculty_info,faculty_info,1.0,5.41,True,,True,"Administrative staff includes Mr. Salman Joseph (Registrar), Ms. Riya George (Finance Office), and Mr. Samuel Paul (Student Support)."
+May I know who teaches this course??,faculty_info,faculty_info,1.0,5.56,True,,True,"Courses are typically handled by department specialists; for example, AI courses are taught by Dr. Anjali Menon and Business Strategy by Dr. Meera Suresh."
+I want to know faculty profile.?,faculty_info,faculty_info,1.0,5.33,True,,True,"Faculty profiles include qualifications, publications, and achievements. For example, Dr. Anjali Menon has published in multiple AI research journals."
+professors in computer science?,faculty_info,faculty_info,1.0,5.35,True,,True,"The Computer Science department includes faculty like Dr. Anjali Menon (AI), Mr. Arjun Kumar (Networking), and Mrs. Leena Roy (Programming)."
+I want to know HOD name.?,faculty_info,faculty_info,1.0,5.75,True,,True,"The Head of Department is Dr. Anjali Menon for Computer Science, and Prof. Daniel Thomas for Engineering."
+principal name?,faculty_info,faculty_info,1.0,5.17,True,,True,The Principal of the institution is Dr. Naveen Radhakrishnan.
+dean name?,faculty_info,faculty_info,1.0,5.17,True,,True,The Academic Dean is Dr. Meera Suresh.
+director name,faculty_info,faculty_info,1.0,5.19,True,,True,The campus director is Mr. Samuel Paul.
+Can you tell me what qualification required for teachers??,faculty_info,faculty_info,1.0,5.75,True,,True,University teachers generally require postgraduate degrees and teaching certifications.
+Could you explain what qualifications are required for teachers?,faculty_info,faculty_info,1.0,5.84,True,,True,A minimum postgraduate degree along with teaching certification is usually required.
+I want to know qualification needed for teachers.?,faculty_info,faculty_info,1.0,5.69,True,,True,Teachers typically must have relevant degrees such as Master's or PhD depending on the subject.
+May I know teacher qualification requirements??,faculty_info,faculty_info,1.0,5.56,True,,True,Qualification requirements differ by department; most require a Master's or higher.
+May I know minimum qualification for professors?,faculty_info,faculty_info,1.0,5.5,True,,True,Universities often require a PhD or equivalent research experience for professor roles.
+I want to know minimum qualification for teachers.?,faculty_info,faculty_info,1.0,5.63,True,,True,A postgraduate degree and relevant training are required for teaching positions.
+What about qualification to become a teacher??,faculty_info,faculty_info,1.0,5.68,True,,True,"To become a university teacher, postgraduate education and subject specialization are required."
+What about name??,university_name,university_name,1.0,5.07,True,,True,The name of the university is XYZ University.
+uni name,university_name,university_name,1.0,5.29,True,,True,The name of the university is XYZ University.
+Can you tell me name of uni??,university_name,university_name,1.0,5.55,True,,True,The name of the university is XYZ University.
+Help me with name university.,university_name,university_name,1.0,5.42,True,,True,The name of the university is XYZ University.
+Can you tell me university name??,university_name,university_name,1.0,5.53,True,,True,The name of the university is XYZ University.
+I want to know what is the uni name.?,university_name,university_name,1.0,5.41,True,,True,The name of the university is XYZ University.
+Please tell me what's your uni name.?,university_name,university_name,1.0,5.77,True,,True,The name of the university is XYZ University.
+Could you explain what is your university name??,university_name,university_name,1.0,5.48,True,,True,The name of the university is XYZ University.
+Can you tell me which university is this??,university_name,university_name,1.0,5.62,True,,True,This is XYZ University.
+Can you tell me official name of university??,university_name,university_name,1.0,5.67,True,,True,The official name of the university is XYZ University.
+good morning,greeting,greeting,1.0,5.09,True,,True,"Hi! Ask me about admissions, fees, hostel, placements, exams, scholarships, transport, or contact details."
+I want to know good evening.?,greeting,greeting,1.0,5.56,True,,True,"Hi! Ask me about admissions, fees, hostel, placements, exams, scholarships, transport, or contact details."
+May I know good afternoon??,greeting,greeting,1.0,5.45,True,,True,"Hi! Ask me about admissions, fees, hostel, placements, exams, scholarships, transport, or contact details."
+What about class schedule?,class_schedule,class_schedule,1.0,5.33,True,,True,Class schedules are available on the student portal under the timetable section.
+Please tell me class timetable.?,class_schedule,class_schedule,1.0,5.35,True,,True,You can view your class timetable in the student portal.
+What about lecture schedule??,class_schedule,class_schedule,1.0,5.32,True,,True,Lecture schedules are published on the student portal in the timetable section.
+May I know weekly timetable??,class_schedule,class_schedule,1.0,5.41,True,,True,Weekly timetables are available on the student portal.
+May I know where can i see my timetable??,class_schedule,class_schedule,1.0,5.68,True,,True,You can see your timetable in the student portal under Timetable/Class Schedule.
+Could you explain when do classes start??,class_schedule,class_schedule,1.0,5.65,True,,True,Class start dates and schedules are announced before each semester on the student portal.
+timetable for this semester?,class_schedule,class_schedule,1.0,5.36,True,,True,Semester timetables are available in the student portal timetable section.
+class sdchule,class_schedule,class_schedule,1.0,5.24,True,,True,Class schedules are available on the student portal under the timetable section.
+today class schedule?,class_schedule,class_schedule,1.0,5.21,True,,True,Please check the student portal timetable section for today’s class schedule.
+May I know how to get library card??,library_card,library_card,1.0,5.67,True,,True,Library cards are issued at the library counter after registration.
+Please tell me library card apply.?,library_card,library_card,1.0,5.53,True,,True,You can apply for a library card at the library desk by submitting your student ID.
+Can you tell me lost my library card?,library_card,library_card,1.0,5.58,True,,True,You can request a replacement library card at the library counter.
+Can you tell me replace library card??,library_card,library_card,1.0,5.75,True,,True,Library card replacement can be requested at the library desk.
+I want to know library membership.?,library_card,library_card,1.0,5.58,True,,True,Library membership is activated when you register and collect your library card.
+I want to know exam hall ticket.?,exam_hall_ticket,exam_hall_ticket,1.0,5.62,True,,True,Hall tickets are usually available on the student portal before exams. Download and print it.
+how to download hall ticket,exam_hall_ticket,exam_hall_ticket,1.0,5.34,True,,True,You can download your hall ticket from the student portal under Exams/Hall Ticket.
+What about hall ticket download?,exam_hall_ticket,exam_hall_ticket,1.0,5.14,True,,True,Hall tickets can be downloaded from the student portal under the exams section.
+Help me with what is passing mark.,exam_passing,exam_passing,1.0,5.52,True,,True,Passing marks depend on the course rules. Check the exam regulations or course handbook.
+I want to know passing marks.,exam_passing,exam_passing,1.0,5.48,True,,True,Passing marks vary by course and are stated in the exam regulations.
+Help me with how to apply for revaluation.?,revaluation,revaluation,1.0,5.38,True,,True,Revaluation requests can be submitted through the exam portal within the announced deadline.
+What about revaluation process??,revaluation,revaluation,1.0,5.64,True,,True,You can apply for revaluation via the student portal under Results/Revaluation.
+Could you explain results announcement date??,results,results,1.0,5.52,True,,True,Results are typically published within a few weeks after exams. Notifications are sent when available.
+Can you tell me when will results come??,results,results,1.0,5.64,True,,True,Results are usually released within a few weeks after exams. Check the student portal for updates.
+Can you tell me how to check my results??,results,results,1.0,5.84,True,,True,You can check results in the student portal under Results.
+I want to know result recheck process.?,results,results,1.0,5.8,True,,True,Recheck/revaluation options are available via the student portal under Results.
+Please tell me semester results date.,results,results,1.0,5.5,True,,True,Semester result dates are announced after exams. Please check the portal for the latest update.
+Can you tell me tell me a joke?,unknown,unknown,1.0,11.3,True,,True,"I can help with university-related questions such as admissions, fees, hostel, exams, placements, and scholarships."
+Help me with what is the weather today.?,unknown,unknown,1.0,11.44,True,,True,"I can help with university-related questions. Please ask about admissions, fees, hostel, exams, or scholarships."
+May I know who is messi?,unknown,unknown,1.0,11.37,True,,True,"I can help with university-related questions such as admissions, fees, hostel, exams, placements, and scholarships."
+Could you explain what departments are there?,departments,departments,1.0,5.67,True,,True,"We offer the following departments/programs: CSE, ECE, Mechanical, Civil, EEE, Management. Which one would you like details about?"
 list of departments,departments,departments,1.0,5.22,True,,True,"We offer departments/programs such as CSE, ECE, Mechanical, Civil, EEE, and Management."
-available departments,departments,departments,1.0,5.18,True,,True,"Available departments include CSE, ECE, Mechanical, Civil, EEE, and Management."
-available courses,departments,departments,1.0,5.15,True,,True,"We offer courses/programs across departments like CSE, ECE, Mechanical, Civil, EEE, and Management."
-what programs do you offer,departments,departments,1.0,5.38,True,,True,"Programs offered include CSE, ECE, Mechanical, Civil, EEE, and Management."
-branches in the college,departments,departments,1.0,5.27,True,,True,"Branches/departments available: CSE, ECE, Mechanical, Civil, EEE, Management."
-show all branches,departments,departments,1.0,5.04,True,,True,"Branches available: CSE, ECE, Mechanical, Civil, EEE, Management."
-courses offered,departments,departments,1.0,4.9,True,,True,"Courses are offered under CSE, ECE, Mechanical, Civil, EEE, and Management departments."
-cse,department_details,department_details,1.0,5.08,True,,True,"Computer Science Engineering (CSE) offers courses in programming, AI, data science, and software development."
-ece,department_details,department_details,1.0,5.18,True,,True,"Electronics and Communication Engineering (ECE) focuses on electronics, communication systems, and embedded technologies."
-mechanical,department_details,department_details,1.0,5.22,True,,True,"Mechanical Engineering covers design, manufacturing, thermodynamics, and automation."
-civil,department_details,department_details,1.0,5.04,True,,True,"Civil Engineering focuses on construction, structural design, and infrastructure development."
-eee,department_details,department_details,1.0,5.12,True,,True,"Electrical and Electronics Engineering covers power systems, control systems, and electrical machines."
-management,department_details,department_details,1.0,4.91,True,,True,"Management studies include business administration, finance, marketing, and human resources."
-student,student_info,student_info,1.0,4.98,True,,True,"Students can access timetable, attendance, results, fees, and announcements through the student portal."
-students,student_info,student_info,1.0,5.06,True,,True,"Students can access timetable, attendance, results, fees, and announcements through the student portal."
-student portal,student_info,student_info,1.0,5.15,True,,True,"The student portal provides access to timetable, attendance, exam details, results, and fee payments."
-student services,student_info,student_info,1.0,5.09,True,,True,"Student services include academic support, counseling, library services, and placement guidance."
-student support,student_info,student_info,1.0,5.18,True,,True,Student support is available through the student affairs office and the help desk portal.
-parking,transport,transport,0.8261,4.94,True,,True,Parking space is available for registered vehicles with a parking pass.
-perking,transport,unknown,0.1363,9.97,False,,True,I’m not sure I understood. Could you rephrase your question?
-parkng,transport,transport,0.8261,11.81,True,,True,Parking space is available for registered vehicles with a parking pass.
-vehicle parking,transport,transport,0.7907,5.11,True,,True,Parking space is available for registered vehicles with a parking pass.
-money,fees,unknown,0.1574,10.25,False,,True,I’m not sure I understood. Could you rephrase your question?
-cost,fees,unknown,0.1388,9.98,False,,True,I’m not sure I understood. Could you rephrase your question?
-total cost,fees,unknown,0.1457,10.05,False,,True,I’m not sure I understood. Could you rephrase your question?
-college fees,fees,fees,0.8128,5.1,True,,True,"Yes, fees are generally charged semester-wise and details are shared during enrollment."
-teacher,faculty_info,student_info,0.6601,5.1,False,,True,"Students can access timetable, attendance, results, fees, and announcements through the student portal."
-teachers,faculty_info,faculty_info,0.6906,5.08,True,,True,"Our teaching staff includes specialists such as Dr. Anjali Menon (AI & Data Science), Prof. Daniel Thomas (Mechanical & Robotics), and Dr. Meera Suresh (Business Strategy)."
-faculty,faculty_info,faculty_info,0.775,5.15,True,,True,"Key faculty members include Dr. Anjali Menon – Head of Computer Science, Prof. Daniel Thomas – Senior Engineering Faculty, and Dr. Meera Suresh – Director of Business Studies."
-staff,faculty_info,faculty_info,0.8319,5.19,True,,True,"Administrative staff includes Mr. Salman Joseph (Registrar), Ms. Riya George (Finance Office), and Mr. Samuel Paul (Student Support)."
-student info,student_info,student_info,0.7543,4.95,True,,True,"Students can access timetable, attendance, results, fees, and announcements through the student portal."
-student details,student_info,student_info,0.7898,5.19,True,,True,"Students can access timetable, attendance, results, fees, and announcements through the student portal."
+Could you explain available departments?,departments,departments,1.0,5.26,True,,True,"Available departments include CSE, ECE, Mechanical, Civil, EEE, and Management."
+Can you tell me available courses?,departments,departments,1.0,5.6,True,,True,"We offer courses/programs across departments like CSE, ECE, Mechanical, Civil, EEE, and Management."
+Please tell me what programs do you offer.?,departments,departments,1.0,5.67,True,,True,"Programs offered include CSE, ECE, Mechanical, Civil, EEE, and Management."
+Can you tell me branches in the college?,departments,departments,1.0,5.68,True,,True,"Branches/departments available: CSE, ECE, Mechanical, Civil, EEE, Management."
+Please tell me show all branches.?,departments,departments,1.0,5.54,True,,True,"Branches available: CSE, ECE, Mechanical, Civil, EEE, Management."
+I want to know courses offered.,departments,departments,1.0,5.48,True,,True,"Courses are offered under CSE, ECE, Mechanical, Civil, EEE, and Management departments."
+I want to know cse.,department_details,department_details,1.0,5.43,True,,True,"Computer Science Engineering (CSE) offers courses in programming, AI, data science, and software development."
+Could you explain ece??,department_details,department_details,1.0,5.32,True,,True,"Electronics and Communication Engineering (ECE) focuses on electronics, communication systems, and embedded technologies."
+Could you explain mechanical?,department_details,department_details,1.0,5.31,True,,True,"Mechanical Engineering covers design, manufacturing, thermodynamics, and automation."
+civil?,department_details,department_details,1.0,28.03,True,,True,"Civil Engineering focuses on construction, structural design, and infrastructure development."
+What about eee?,department_details,department_details,1.0,7.07,True,,True,"Electrical and Electronics Engineering covers power systems, control systems, and electrical machines."
+management?,department_details,department_details,1.0,5.72,True,,True,"Management studies include business administration, finance, marketing, and human resources."
+Please tell me student.,student_info,student_info,1.0,6.0,True,,True,"Students can access timetable, attendance, results, fees, and announcements through the student portal."
+Could you explain students??,student_info,student_info,1.0,5.29,True,,True,"Students can access timetable, attendance, results, fees, and announcements through the student portal."
+May I know student portal??,student_info,student_info,1.0,5.52,True,,True,"The student portal provides access to timetable, attendance, exam details, results, and fee payments."
+What about student services??,student_info,student_info,1.0,5.16,True,,True,"Student services include academic support, counseling, library services, and placement guidance."
+Can you tell me student support??,student_info,student_info,1.0,5.7,True,,True,Student support is available through the student affairs office and the help desk portal.
+Please tell me hostel cost.?,hostel,hostel,1.0,5.72,True,,True,Hostel cost depends on room type and services included. Check the hostel fee section for details.
+Help me with scholarship deadline.?,scholarship,scholarship,1.0,5.42,True,,True,Scholarship deadlines are announced each academic year. You should apply before the closing date.
+Please tell me Do you accept international students.?,admission,admission,1.0,5.86,True,,True,"Yes, international applicants are welcome and may require a passport and visa documents during the process."
+When are exams scheduled?,exam_dates,exam_dates,1.0,5.39,True,,True,Exam schedules are announced before the start of each term and posted on the student portal.
+What documents required,admission,admission,1.0,5.34,True,,True,"You usually need ID, prior academic certificates, photos, and any other documents listed in the requirement section."
+I want to know How to contact.,contact,contact,1.0,5.83,True,,True,"You can contact support via email, phone, or submitting a query through the help desk portal."
+Can you tell me internship opportunities??,placements,placements,1.0,5.56,True,,True,Internships are encouraged and opportunities are shared through the placement portal.
+What about When do results come?,exam_dates,exam_dates,1.0,5.49,True,,True,Results are typically published within a few weeks after exams. Notifications are sent when they are available.
+Please tell me resume workshop.,placements,placements,1.0,5.51,True,,True,Training workshops are conducted to help students prepare resumes and improve interview skills.
+I want to know late fee charges.,library,library,1.0,5.67,True,,True,Late fees apply if books are returned after the due date. The charges are per day.
+CGPA for scholarship?,scholarship,scholarship,1.0,5.51,True,,True,Some scholarships require maintaining a minimum CGPA during the course of study.
+Help me with How can I apply for admission.,admission,admission,1.0,5.71,True,,True,You can apply online through the admission portal by submitting the application form and required documents.
+What about What is the fee structure?,fees,fees,1.0,5.53,True,,True,The fee structure varies by program and semester. You can check the breakdown in the fee section of the student portal.
+I want to know Office timings.?,contact,contact,1.0,5.59,True,,True,Office hours are typically standard weekdays. Check the website for updated timing.
+Can you tell me Do international students pay more??,fees,fees,1.0,5.78,True,,True,"Yes, international students may have a different fee policy. Details are usually mentioned under international admissions."
+I want to know Is scholarship available.?,scholarship,scholarship,1.0,5.69,True,,True,"Scholarships are offered based on merit, special categories, or financial need. Applications may require supporting documents."
+May I know expense??,fees,fees,1.0,5.22,True,,True,"Overall expenses depend on tuition, hostel, and materials. Budget guidelines are available for students."
+I want to know How to apply for scholarship.?,scholarship,scholarship,1.0,5.8,True,,True,You can apply for scholarships during admission or through the scholarship section with the required documents.
+I want to know How much is the course fee.?,fees,fees,1.0,5.48,True,,True,Course fees depend on the type and duration of the program. You can check the estimated cost on the programs page.
+Could you explain Is hostel available?,hostel,hostel,1.0,5.68,True,,True,"Yes, hostel accommodation is available and applications can be submitted through the student portal."
+Could you explain When is last date to apply??,admission,admission,1.0,5.81,True,,True,Application deadlines are announced for each intake. The most recent date can be viewed in the admission schedule.
+What about transport fee?,transport,transport,1.0,5.43,True,,True,Transport fee depends on the selected route and is paid separately.
+Help me with bus service available.,transport,transport,1.0,5.62,True,,True,Transport services cover major routes and require registration at the start of term.
+Can you tell me campus visit?,contact,contact,1.0,5.48,True,,True,You can schedule a campus visit through the booking form available in the visitor section.
+Could you explain Visitors in hostel??,hostel,hostel,1.0,5.62,True,,True,Visitors are allowed during certain hours after registering at the security desk.
+Could you explain Is there any concession??,fees,fees,1.0,5.52,True,,True,Fee concessions or waivers may be offered based on merit or specific categories. You may be required to apply with supporting documents.
+What about management quota available??,admission,admission,1.0,5.51,True,,True,Limited seats may be available under special categories. Eligibility and process may differ.
+Help me with semester fee.?,fees,fees,1.0,5.47,True,,True,"Yes, fees are generally charged semester-wise and details are shared during enrollment."
+Can you tell me Is ID card required for exam??,exam_dates,exam_dates,1.0,5.37,True,,True,"Yes, students must carry ID cards and hall tickets to enter the exam hall."
+I want to know hostel wifi.?,hostel,hostel,1.0,5.71,True,,True,Wi-Fi is available for students staying in the hostel. Speed and usage guidelines apply.
+Can you tell me Can I apply without exam?,admission,admission,1.0,5.72,True,,True,Some courses allow direct admission based on merit. Check eligibility rules for your selected program.
+Help me with Is fee refundable.,fees,fees,1.0,5.72,True,,True,Some part of the fee may be refundable depending on withdrawal timelines. Refund rules are listed in the policy section.
+Can you tell me Reschedule exam?,exam_dates,exam_dates,1.0,5.7,True,,True,Exam rescheduling is allowed under specific valid circumstances and requires an official request.
+Could you explain Is food included??,hostel,hostel,1.0,5.59,True,,True,Meals are provided under the hostel mess plan and are scheduled weekly.
+What about How long is exam duration??,exam_dates,exam_dates,1.0,5.61,True,,True,Most exams are around 2–3 hours depending on the course requirements.
+Could you explain library timing??,library,library,1.0,5.32,True,,True,The library operates during extended hours on weekdays and limited hours during weekends.
+I want to know phone number.?,contact,contact,1.0,5.35,True,,True,Phone support is available during office hours. You can find the contact number on the contact us page.
+What about what is the institution name?,institution_info,institution_info,1.0,5.64,True,,True,The institution name is XYZ.
+Please tell me name of institution.,institution_info,institution_info,1.0,5.49,True,,True,The institution name is XYZ .
+Could you explain name of the institution??,institution_info,institution_info,1.0,5.58,True,,True,The name of the institution is XYZ.
+institution?,institution_info,institution_info,1.0,5.04,True,,True,The institution is known as XYZ.
+I want to know institution name please.?,institution_info,institution_info,1.0,5.63,True,,True,The institution name is XYZ.
+Help me with XYZ institution name.?,institution_info,institution_info,1.0,5.45,True,,True,The institution is commonly called XYZ.
+May I know XYZ meaning please?,institution_info,institution_info,1.0,5.45,True,,True,XYZ means Technical School of Innovation.
+May I know how to pay semester fees?,fees,fees,1.0,5.58,True,,True,"You can pay your semester fees online through the student portal using UPI, net banking, or debit/credit card."
+Please tell me how can I pay my fees.,fees,fees,1.0,5.89,True,,True,You can pay fees securely online through the student login portal.
+Could you explain how to pay my sem fees??,fees,fees,1.0,5.43,True,,True,You can pay your semester fees through the online student portal using your preferred payment method.
+Help me with where do I pay the fees.?,fees,fees,1.0,5.78,True,,True,Fees can be paid online or at the finance office if offline payment is required.
+I want to know can I pay fees online.,fees,fees,1.0,5.62,True,,True,"Yes, online fee payment is available through the student portal."
+I want to know is offline payment available.,fees,fees,1.0,5.68,True,,True,Offline fee payment may be available through bank deposit or cheque at the finance office.
+Please tell me do you accept card payment.?,fees,fees,1.0,5.58,True,,True,"Yes, the finance department accepts card payments for fee transactions."
+I want to know fee payment options.,fees,fees,1.0,5.64,True,,True,"Payment options include online banking, UPI, card, or direct submission depending on availability."
+Can you tell me how to pay tuition fee??,fees,fees,1.0,5.76,True,,True,Tuition fees can be paid through the official online fee payment portal.
+I want to know how to pay course fee.,fees,fees,1.0,5.82,True,,True,Course fees should be paid online through your student login page.
+What about can I pay fee in installments??,fees,fees,1.0,5.76,True,,True,Installment options may be available depending on university policy; contact finance office for eligibility.
+I want to know where to pay hostel fee.?,fees,fees,1.0,5.62,True,,True,Hostel fees can be paid along with semester fees through the same online portal.
+bank transfer for fee,fees,fees,1.0,5.31,True,,True,You may complete payment using bank transfer; ensure you upload the payment proof if required.
+Can you tell me fee payment receipt?,fees,fees,1.0,5.68,True,,True,Receipts are generated automatically after successful online payment and can be downloaded.
+May I know department fees??,fees,fees,1.0,5.49,True,,True,Department fees vary based on the program and specialization.
+I want to know dept fees.,fees,fees,1.0,5.48,True,,True,Department fees depend on the course you are enrolled in.
+Can you tell me fees for department??,fees,fees,1.0,5.63,True,,True,Fees for a department depend on the chosen academic program.
+May I know how much is department fee?,fees,fees,1.0,5.63,True,,True,Department fee amounts may vary; please refer to your program's fee structure.
+Help me with what is the dept fee.,fees,fees,1.0,5.69,True,,True,Department fees are listed in the official fee structure.
+May I know department course fee?,fees,fees,1.0,5.48,True,,True,Course fees differ by department and program type.
+What about dept course fees?,fees,fees,1.0,5.48,True,,True,Course fees for each department are provided in the fee brochure.
+May I know professor details??,faculty_info,faculty_info,1.0,5.25,True,,True,"Some of our distinguished professors include Dr. Anjali Menon - PhD Computer Science, Prof. Daniel Thomas - M.Tech Engineering, and Dr. Meera Suresh - MBA and PhD Business Management."
+I want to know who are the professors.,faculty_info,faculty_info,1.0,5.67,True,,True,"The university faculty consists of experienced professors across departments including Dr. Anjali Menon (CS), Prof. Daniel Thomas (Engineering), and Dr. Meera Suresh (Business)."
+Could you explain faculty list?,faculty_info,faculty_info,1.0,5.51,True,,True,"Key faculty members include Dr. Anjali Menon – Head of Computer Science, Prof. Daniel Thomas – Senior Engineering Faculty, and Dr. Meera Suresh – Director of Business Studies."
+May I know teachers information?,faculty_info,faculty_info,1.0,5.46,True,,True,"Our teaching staff includes specialists such as Dr. Anjali Menon (AI & Data Science), Prof. Daniel Thomas (Mechanical & Robotics), and Dr. Meera Suresh (Business Strategy)."
+Could you explain professor contact??,faculty_info,faculty_info,1.0,5.46,True,,True,"You may contact professors through their official institutional email; for example, anjali.menon@xyz.edu, daniel.thomas@xyz.edu, and meera.suresh@xyz.edu."
+Could you explain department professor names??,faculty_info,faculty_info,1.0,5.71,True,,True,"Each department has professors like Dr. Anjali Menon (CS Dept), Prof. Daniel Thomas (Engineering Dept), and Dr. Meera Suresh (Business Dept)."
+Can you tell me who teaches this course??,faculty_info,faculty_info,1.0,5.74,True,,True,"Courses are typically handled by department specialists; for example, AI courses are taught by Dr. Anjali Menon and Business Strategy by Dr. Meera Suresh."
+Please tell me professors in computer science.,faculty_info,faculty_info,1.0,5.69,True,,True,"The Computer Science department includes faculty like Dr. Anjali Menon (AI), Mr. Arjun Kumar (Networking), and Mrs. Leena Roy (Programming)."
+Can you tell me HOD name??,faculty_info,faculty_info,1.0,5.65,True,,True,"The Head of Department is Dr. Anjali Menon for Computer Science, and Prof. Daniel Thomas for Engineering."
+Help me with principal name.?,faculty_info,faculty_info,1.0,5.53,True,,True,The Principal of the institution is Dr. Naveen Radhakrishnan.
+What about dean name??,faculty_info,faculty_info,1.0,5.25,True,,True,The Academic Dean is Dr. Meera Suresh.
+What about director name??,faculty_info,faculty_info,1.0,5.31,True,,True,The campus director is Mr. Samuel Paul.
+what qualification required for teachers,faculty_info,faculty_info,1.0,5.29,True,,True,University teachers generally require postgraduate degrees and teaching certifications.
+What about what qualifications are required for teachers??,faculty_info,faculty_info,1.0,5.72,True,,True,A minimum postgraduate degree along with teaching certification is usually required.
+Help me with qualification needed for teachers.?,faculty_info,faculty_info,1.0,5.75,True,,True,Teachers typically must have relevant degrees such as Master's or PhD depending on the subject.
+What about teacher qualification requirements?,faculty_info,faculty_info,1.0,5.55,True,,True,Qualification requirements differ by department; most require a Master's or higher.
+What about minimum qualification for professors??,faculty_info,faculty_info,1.0,5.51,True,,True,Universities often require a PhD or equivalent research experience for professor roles.
+Could you explain qualification to become a teacher??,faculty_info,faculty_info,1.0,5.73,True,,True,"To become a university teacher, postgraduate education and subject specialization are required."
+name?,university_name,university_name,1.0,5.08,True,,True,The name of the university is XYZ University.
+What about uni name?,university_name,university_name,1.0,5.59,True,,True,The name of the university is XYZ University.
+May I know name of uni?,university_name,university_name,1.0,5.73,True,,True,The name of the university is XYZ University.
+name university,university_name,university_name,1.0,5.27,True,,True,The name of the university is XYZ University.
+university name?,university_name,university_name,1.0,4.92,True,,True,The name of the university is XYZ University.
+What about what is the uni name??,university_name,university_name,1.0,5.5,True,,True,The name of the university is XYZ University.
+May I know what's your uni name??,university_name,university_name,1.0,6.24,True,,True,The name of the university is XYZ University.
+I want to know which university is this.?,university_name,university_name,1.0,5.68,True,,True,This is XYZ University.
+Help me with official name of university.,university_name,university_name,1.0,5.7,True,,True,The official name of the university is XYZ University.
+What about good morning??,greeting,greeting,1.0,5.44,True,,True,"Hi! Ask me about admissions, fees, hostel, placements, exams, scholarships, transport, or contact details."
+What about good evening??,greeting,greeting,1.0,5.26,True,,True,"Hi! Ask me about admissions, fees, hostel, placements, exams, scholarships, transport, or contact details."
+Can you tell me good afternoon??,greeting,greeting,1.0,5.47,True,,True,"Hi! Ask me about admissions, fees, hostel, placements, exams, scholarships, transport, or contact details."
+class schedule,class_schedule,class_schedule,1.0,5.24,True,,True,Class schedules are available on the student portal under the timetable section.
+Help me with class timetable.?,class_schedule,class_schedule,1.0,5.51,True,,True,You can view your class timetable in the student portal.
+Can you tell me lecture schedule?,class_schedule,class_schedule,1.0,5.66,True,,True,Lecture schedules are published on the student portal in the timetable section.
+weekly timetable,class_schedule,class_schedule,1.0,5.21,True,,True,Weekly timetables are available on the student portal.
+I want to know where can i see my timetable.?,class_schedule,class_schedule,1.0,5.42,True,,True,You can see your timetable in the student portal under Timetable/Class Schedule.
+when do classes start,class_schedule,class_schedule,1.0,5.29,True,,True,Class start dates and schedules are announced before each semester on the student portal.
+I want to know timetable for this semester.?,class_schedule,class_schedule,1.0,5.65,True,,True,Semester timetables are available in the student portal timetable section.
+Can you tell me class sdchule??,class_schedule,class_schedule,1.0,5.64,True,,True,Class schedules are available on the student portal under the timetable section.
+I want to know today class schedule.?,class_schedule,class_schedule,1.0,5.52,True,,True,Please check the student portal timetable section for today’s class schedule.
+Could you explain how to get library card?,library_card,library_card,1.0,5.8,True,,True,Library cards are issued at the library counter after registration.
+Please tell me library card apply.,library_card,library_card,1.0,5.49,True,,True,You can apply for a library card at the library desk by submitting your student ID.
+Please tell me replace library card.,library_card,library_card,1.0,5.43,True,,True,Library card replacement can be requested at the library desk.
+Can you tell me library membership??,library_card,library_card,1.0,5.53,True,,True,Library membership is activated when you register and collect your library card.
+Could you explain exam hall ticket??,exam_hall_ticket,exam_hall_ticket,1.0,5.55,True,,True,Hall tickets are usually available on the student portal before exams. Download and print it.
+What about how to download hall ticket??,exam_hall_ticket,exam_hall_ticket,1.0,5.58,True,,True,You can download your hall ticket from the student portal under Exams/Hall Ticket.
+I want to know hall ticket download.?,exam_hall_ticket,exam_hall_ticket,1.0,5.6,True,,True,Hall tickets can be downloaded from the student portal under the exams section.
+I want to know what is passing mark.?,exam_passing,exam_passing,1.0,5.52,True,,True,Passing marks depend on the course rules. Check the exam regulations or course handbook.
+Could you explain passing marks?,exam_passing,exam_passing,1.0,5.37,True,,True,Passing marks vary by course and are stated in the exam regulations.
+Can you tell me how to apply for revaluation?,revaluation,revaluation,1.0,149.96,True,,True,Revaluation requests can be submitted through the exam portal within the announced deadline.
+revaluation process?,revaluation,revaluation,1.0,6.85,True,,True,You can apply for revaluation via the student portal under Results/Revaluation.
+What about results announcement date?,results,results,1.0,6.29,True,,True,Results are typically published within a few weeks after exams. Notifications are sent when available.
+Help me with how to check my results.?,results,results,1.0,6.07,True,,True,You can check results in the student portal under Results.
+What about result recheck process?,results,results,1.0,5.82,True,,True,Recheck/revaluation options are available via the student portal under Results.
+Can you tell me semester results date??,results,results,1.0,5.9,True,,True,Semester result dates are announced after exams. Please check the portal for the latest update.
+Help me with tell me a joke.,unknown,unknown,1.0,11.6,True,,True,"I can help with university-related questions such as admissions, fees, hostel, exams, placements, and scholarships."
+May I know what is the weather today?,unknown,unknown,1.0,11.42,True,,True,"I can help with university-related questions. Please ask about admissions, fees, hostel, exams, or scholarships."
+What about who is messi??,unknown,unknown,1.0,11.25,True,,True,"I can help with university-related questions such as admissions, fees, hostel, exams, placements, and scholarships."
+May I know list of departments??,departments,departments,1.0,5.62,True,,True,"We offer departments/programs such as CSE, ECE, Mechanical, Civil, EEE, and Management."
+Could you explain available departments??,departments,departments,1.0,5.61,True,,True,"Available departments include CSE, ECE, Mechanical, Civil, EEE, and Management."
+I want to know available courses.,departments,departments,1.0,5.44,True,,True,"We offer courses/programs across departments like CSE, ECE, Mechanical, Civil, EEE, and Management."
+Can you tell me what programs do you offer??,departments,departments,1.0,5.94,True,,True,"Programs offered include CSE, ECE, Mechanical, Civil, EEE, and Management."
+May I know branches in the college??,departments,departments,1.0,5.7,True,,True,"Branches/departments available: CSE, ECE, Mechanical, Civil, EEE, Management."
+May I know show all branches??,departments,departments,1.0,5.38,True,,True,"Branches available: CSE, ECE, Mechanical, Civil, EEE, Management."
+What about courses offered??,departments,departments,1.0,5.16,True,,True,"Courses are offered under CSE, ECE, Mechanical, Civil, EEE, and Management departments."
+May I know cse?,department_details,department_details,1.0,5.54,True,,True,"Computer Science Engineering (CSE) offers courses in programming, AI, data science, and software development."
+Please tell me ece.?,department_details,department_details,1.0,5.51,True,,True,"Electronics and Communication Engineering (ECE) focuses on electronics, communication systems, and embedded technologies."
+Help me with mechanical.,department_details,department_details,1.0,5.28,True,,True,"Mechanical Engineering covers design, manufacturing, thermodynamics, and automation."
+Help me with civil.?,department_details,department_details,1.0,5.19,True,,True,"Civil Engineering focuses on construction, structural design, and infrastructure development."
+Could you explain eee??,department_details,department_details,1.0,5.56,True,,True,"Electrical and Electronics Engineering covers power systems, control systems, and electrical machines."
+I want to know management.?,department_details,department_details,1.0,5.51,True,,True,"Management studies include business administration, finance, marketing, and human resources."
+What about student??,student_info,student_info,1.0,5.09,True,,True,"Students can access timetable, attendance, results, fees, and announcements through the student portal."
+I want to know students.,student_info,student_info,1.0,5.46,True,,True,"Students can access timetable, attendance, results, fees, and announcements through the student portal."
+student services?,student_info,student_info,1.0,5.23,True,,True,"Student services include academic support, counseling, library services, and placement guidance."
+I want to know student support.?,student_info,student_info,1.0,5.62,True,,True,Student support is available through the student affairs office and the help desk portal.
+I want to know hostel cost.?,hostel,hostel,1.0,5.6,True,,True,Hostel cost depends on room type and services included. Check the hostel fee section for details.
+Help me with Do you accept international students.?,admission,admission,1.0,5.72,True,,True,"Yes, international applicants are welcome and may require a passport and visa documents during the process."
+Help me with When are exams scheduled.?,exam_dates,exam_dates,1.0,5.51,True,,True,Exam schedules are announced before the start of each term and posted on the student portal.
+May I know What documents required??,admission,admission,1.0,5.64,True,,True,"You usually need ID, prior academic certificates, photos, and any other documents listed in the requirement section."
+Could you explain How to contact??,contact,contact,1.0,5.57,True,,True,"You can contact support via email, phone, or submitting a query through the help desk portal."
+I want to know internship opportunities.?,placements,placements,1.0,5.58,True,,True,Internships are encouraged and opportunities are shared through the placement portal.
+Please tell me When do results come.?,exam_dates,exam_dates,1.0,5.7,True,,True,Results are typically published within a few weeks after exams. Notifications are sent when they are available.
+May I know resume workshop??,placements,placements,1.0,5.39,True,,True,Training workshops are conducted to help students prepare resumes and improve interview skills.
+Could you explain late fee charges?,library,library,1.0,5.5,True,,True,Late fees apply if books are returned after the due date. The charges are per day.
+I want to know ebook access.?,library,library,1.0,5.59,True,,True,Digital library services provide access to ebooks and research material.
+How can I apply for admission,admission,admission,1.0,5.47,True,,True,You can apply online through the admission portal by submitting the application form and required documents.
+Please tell me What is the fee structure.?,fees,fees,1.0,5.56,True,,True,The fee structure varies by program and semester. You can check the breakdown in the fee section of the student portal.
+Office timings?,contact,contact,1.0,5.27,True,,True,Office hours are typically standard weekdays. Check the website for updated timing.
+Please tell me Do international students pay more.,fees,fees,1.0,5.68,True,,True,"Yes, international students may have a different fee policy. Details are usually mentioned under international admissions."
+May I know Do you provide placements??,placements,placements,1.0,5.59,True,,True,Placement assistance is provided through a dedicated placement cell that coordinates with companies.
+Is scholarship available?,scholarship,scholarship,1.0,5.33,True,,True,"Scholarships are offered based on merit, special categories, or financial need. Applications may require supporting documents."
+Help me with How to apply for scholarship.?,scholarship,scholarship,1.0,5.62,True,,True,You can apply for scholarships during admission or through the scholarship section with the required documents.
+How much is the course fee?,fees,fees,1.0,5.63,True,,True,Course fees depend on the type and duration of the program. You can check the estimated cost on the programs page.
+May I know Is hostel available??,hostel,hostel,1.0,5.54,True,,True,"Yes, hostel accommodation is available and applications can be submitted through the student portal."
+Can you tell me When is last date to apply??,admission,admission,1.0,5.35,True,,True,Application deadlines are announced for each intake. The most recent date can be viewed in the admission schedule.
+Can you tell me transport fee??,transport,transport,1.0,5.43,True,,True,Transport fee depends on the selected route and is paid separately.
+bus service available?,transport,transport,1.0,5.21,True,,True,Transport services cover major routes and require registration at the start of term.
+Could you explain campus visit??,contact,contact,1.0,5.45,True,,True,You can schedule a campus visit through the booking form available in the visitor section.
+I want to know Visitors in hostel.?,hostel,hostel,1.0,5.62,True,,True,Visitors are allowed during certain hours after registering at the security desk.
+What about Is there any concession?,fees,fees,1.0,5.61,True,,True,Fee concessions or waivers may be offered based on merit or specific categories. You may be required to apply with supporting documents.
+I want to know management quota available.,admission,admission,1.0,5.7,True,,True,Limited seats may be available under special categories. Eligibility and process may differ.
+What about semester fee??,fees,fees,1.0,5.39,True,,True,"Yes, fees are generally charged semester-wise and details are shared during enrollment."
+May I know Is ID card required for exam??,exam_dates,exam_dates,1.0,5.66,True,,True,"Yes, students must carry ID cards and hall tickets to enter the exam hall."
+What about parking availability??,transport,transport,1.0,5.38,True,,True,Parking space is available for registered vehicles with a parking pass.
+Average package,placements,placements,1.0,5.14,True,,True,The average package varies by course and hiring industry. Reports are usually published annually.
+Can you tell me hostel wifi?,hostel,hostel,1.0,5.66,True,,True,Wi-Fi is available for students staying in the hostel. Speed and usage guidelines apply.
+I want to know Can I apply without exam.,admission,admission,1.0,5.79,True,,True,Some courses allow direct admission based on merit. Check eligibility rules for your selected program.
+Could you explain Is fee refundable?,fees,fees,1.0,5.53,True,,True,Some part of the fee may be refundable depending on withdrawal timelines. Refund rules are listed in the policy section.
+Please tell me Reschedule exam.?,exam_dates,exam_dates,1.0,5.6,True,,True,Exam rescheduling is allowed under specific valid circumstances and requires an official request.
+Can you tell me Is food included??,hostel,hostel,1.0,5.68,True,,True,Meals are provided under the hostel mess plan and are scheduled weekly.
+Could you explain what is the institution name?,institution_info,institution_info,1.0,5.58,True,,True,The institution name is XYZ.
+May I know name of institution??,institution_info,institution_info,1.0,5.45,True,,True,The institution name is XYZ .
+I want to know name of the institution.,institution_info,institution_info,1.0,5.63,True,,True,The name of the institution is XYZ.
+I want to know institution.?,institution_info,institution_info,1.0,5.4,True,,True,The institution is known as XYZ.
+I want to know institution name please.,institution_info,institution_info,1.0,5.54,True,,True,The institution name is XYZ.
+Could you explain XYZ institution name?,institution_info,institution_info,1.0,5.5,True,,True,The institution is commonly called XYZ.
+Could you explain how to pay semester fees??,fees,fees,1.0,5.67,True,,True,"You can pay your semester fees online through the student portal using UPI, net banking, or debit/credit card."
+Could you explain how can I pay my fees??,fees,fees,1.0,5.76,True,,True,You can pay fees securely online through the student login portal.
+May I know how to pay my sem fees?,fees,fees,1.0,5.34,True,,True,You can pay your semester fees through the online student portal using your preferred payment method.
+What about where do I pay the fees?,fees,fees,1.0,5.69,True,,True,Fees can be paid online or at the finance office if offline payment is required.
+May I know can I pay fees online??,fees,fees,1.0,5.65,True,,True,"Yes, online fee payment is available through the student portal."
+is offline payment available,fees,fees,1.0,5.37,True,,True,Offline fee payment may be available through bank deposit or cheque at the finance office.
+Help me with do you accept card payment.,fees,fees,1.0,5.59,True,,True,"Yes, the finance department accepts card payments for fee transactions."
+fee payment options?,fees,fees,1.0,5.24,True,,True,"Payment options include online banking, UPI, card, or direct submission depending on availability."
+how to pay tuition fee,fees,fees,1.0,5.37,True,,True,Tuition fees can be paid through the official online fee payment portal.
+Could you explain how to pay course fee??,fees,fees,1.0,5.67,True,,True,Course fees should be paid online through your student login page.
+Please tell me can I pay fee in installments.?,fees,fees,1.0,5.33,True,,True,Installment options may be available depending on university policy; contact finance office for eligibility.
+May I know where to pay hostel fee?,fees,fees,1.0,5.42,True,,True,Hostel fees can be paid along with semester fees through the same online portal.
+Please tell me bank transfer for fee.,fees,fees,1.0,5.52,True,,True,You may complete payment using bank transfer; ensure you upload the payment proof if required.
+What about fee payment receipt?,fees,fees,1.0,5.48,True,,True,Receipts are generated automatically after successful online payment and can be downloaded.
+May I know is late payment allowed?,fees,fees,1.0,5.61,True,,True,Late payment may be allowed with penalty charges; please check the fee policy.
+Help me with dept fees.?,fees,fees,1.0,5.23,True,,True,Department fees depend on the course you are enrolled in.
+Can you tell me fees for department?,fees,fees,1.0,5.7,True,,True,Fees for a department depend on the chosen academic program.
+Help me with how much is department fee.?,fees,fees,1.0,5.7,True,,True,Department fee amounts may vary; please refer to your program's fee structure.
+May I know what is the dept fee??,fees,fees,1.0,5.63,True,,True,Department fees are listed in the official fee structure.
+What about department course fee?,fees,fees,1.0,5.43,True,,True,Course fees differ by department and program type.
+dept course fees?,fees,fees,1.0,5.16,True,,True,Course fees for each department are provided in the fee brochure.
+Help me with college professor name.?,faculty_info,faculty_info,1.0,5.52,True,,True,"Our faculty includes highly qualified professionals such as Dr. Anjali Menon (Computer Science), Prof. Daniel Thomas (Engineering), and Dr. Meera Suresh (Management)."
+Can you tell me professor details?,faculty_info,faculty_info,1.0,5.52,True,,True,"Some of our distinguished professors include Dr. Anjali Menon - PhD Computer Science, Prof. Daniel Thomas - M.Tech Engineering, and Dr. Meera Suresh - MBA and PhD Business Management."
+What about who are the professors?,faculty_info,faculty_info,1.0,5.35,True,,True,"The university faculty consists of experienced professors across departments including Dr. Anjali Menon (CS), Prof. Daniel Thomas (Engineering), and Dr. Meera Suresh (Business)."
+faculty list,faculty_info,faculty_info,1.0,5.03,True,,True,"Key faculty members include Dr. Anjali Menon – Head of Computer Science, Prof. Daniel Thomas – Senior Engineering Faculty, and Dr. Meera Suresh – Director of Business Studies."
+May I know teachers information??,faculty_info,faculty_info,1.0,5.38,True,,True,"Our teaching staff includes specialists such as Dr. Anjali Menon (AI & Data Science), Prof. Daniel Thomas (Mechanical & Robotics), and Dr. Meera Suresh (Business Strategy)."
+I want to know professor contact.?,faculty_info,faculty_info,1.0,5.55,True,,True,"You may contact professors through their official institutional email; for example, anjali.menon@xyz.edu, daniel.thomas@xyz.edu, and meera.suresh@xyz.edu."
+May I know department professor names?,faculty_info,faculty_info,1.0,5.27,True,,True,"Each department has professors like Dr. Anjali Menon (CS Dept), Prof. Daniel Thomas (Engineering Dept), and Dr. Meera Suresh (Business Dept)."
+staff details?,faculty_info,faculty_info,1.0,5.2,True,,True,"Administrative staff includes Mr. Salman Joseph (Registrar), Ms. Riya George (Finance Office), and Mr. Samuel Paul (Student Support)."
+Please tell me who teaches this course.,faculty_info,faculty_info,1.0,5.61,True,,True,"Courses are typically handled by department specialists; for example, AI courses are taught by Dr. Anjali Menon and Business Strategy by Dr. Meera Suresh."
+May I know faculty profile?,faculty_info,faculty_info,1.0,5.27,True,,True,"Faculty profiles include qualifications, publications, and achievements. For example, Dr. Anjali Menon has published in multiple AI research journals."
+May I know professors in computer science??,faculty_info,faculty_info,1.0,5.61,True,,True,"The Computer Science department includes faculty like Dr. Anjali Menon (AI), Mr. Arjun Kumar (Networking), and Mrs. Leena Roy (Programming)."
+I want to know HOD name.,faculty_info,faculty_info,1.0,5.41,True,,True,"The Head of Department is Dr. Anjali Menon for Computer Science, and Prof. Daniel Thomas for Engineering."
+Could you explain principal name??,faculty_info,faculty_info,1.0,5.4,True,,True,The Principal of the institution is Dr. Naveen Radhakrishnan.
+Can you tell me director name??,faculty_info,faculty_info,1.0,5.52,True,,True,The campus director is Mr. Samuel Paul.
+Can you tell me what qualification required for teachers?,faculty_info,faculty_info,1.0,5.84,True,,True,University teachers generally require postgraduate degrees and teaching certifications.
+Please tell me what qualifications are required for teachers.?,faculty_info,faculty_info,1.0,5.73,True,,True,A minimum postgraduate degree along with teaching certification is usually required.
+Could you explain qualification needed for teachers??,faculty_info,faculty_info,1.0,5.66,True,,True,Teachers typically must have relevant degrees such as Master's or PhD depending on the subject.
+Could you explain teacher qualification requirements??,faculty_info,faculty_info,1.0,5.54,True,,True,Qualification requirements differ by department; most require a Master's or higher.
+Please tell me qualification to become a teacher.?,faculty_info,faculty_info,1.0,5.58,True,,True,"To become a university teacher, postgraduate education and subject specialization are required."
+Please tell me name.,university_name,university_name,1.0,5.36,True,,True,The name of the university is XYZ University.
+Could you explain uni name?,university_name,university_name,1.0,5.45,True,,True,The name of the university is XYZ University.
+What about name of uni??,university_name,university_name,1.0,5.37,True,,True,The name of the university is XYZ University.
+Could you explain name university?,university_name,university_name,1.0,5.34,True,,True,The name of the university is XYZ University.
+Could you explain university name?,university_name,university_name,1.0,5.44,True,,True,The name of the university is XYZ University.
+May I know what is the uni name?,university_name,university_name,1.0,5.74,True,,True,The name of the university is XYZ University.
+Help me with what is your university name.?,university_name,university_name,1.0,5.62,True,,True,The name of the university is XYZ University.
+What about which university is this??,university_name,university_name,1.0,5.53,True,,True,This is XYZ University.
+I want to know good morning.?,greeting,greeting,1.0,5.49,True,,True,"Hi! Ask me about admissions, fees, hostel, placements, exams, scholarships, transport, or contact details."
+I want to know good evening.,greeting,greeting,1.0,5.49,True,,True,"Hi! Ask me about admissions, fees, hostel, placements, exams, scholarships, transport, or contact details."
+What about good afternoon??,greeting,greeting,1.0,5.31,True,,True,"Hi! Ask me about admissions, fees, hostel, placements, exams, scholarships, transport, or contact details."
+May I know class schedule?,class_schedule,class_schedule,1.0,5.45,True,,True,Class schedules are available on the student portal under the timetable section.
+What about class timetable??,class_schedule,class_schedule,1.0,5.51,True,,True,You can view your class timetable in the student portal.
+Please tell me lecture schedule.?,class_schedule,class_schedule,1.0,5.47,True,,True,Lecture schedules are published on the student portal in the timetable section.
+weekly timetable?,class_schedule,class_schedule,1.0,5.15,True,,True,Weekly timetables are available on the student portal.
+Help me with where can i see my timetable.,class_schedule,class_schedule,1.0,5.65,True,,True,You can see your timetable in the student portal under Timetable/Class Schedule.
+May I know when do classes start??,class_schedule,class_schedule,1.0,5.61,True,,True,Class start dates and schedules are announced before each semester on the student portal.
+May I know timetable for this semester??,class_schedule,class_schedule,1.0,5.52,True,,True,Semester timetables are available in the student portal timetable section.
+Please tell me class sdchule.?,class_schedule,class_schedule,1.0,5.54,True,,True,Class schedules are available on the student portal under the timetable section.
+Please tell me today class schedule.?,class_schedule,class_schedule,1.0,5.6,True,,True,Please check the student portal timetable section for today’s class schedule.
+Could you explain how to get library card??,library_card,library_card,1.0,5.68,True,,True,Library cards are issued at the library counter after registration.
+What about library card apply?,library_card,library_card,1.0,5.24,True,,True,You can apply for a library card at the library desk by submitting your student ID.
+Help me with lost my library card.,library_card,library_card,1.0,5.63,True,,True,You can request a replacement library card at the library counter.
+What about replace library card?,library_card,library_card,1.0,5.31,True,,True,Library card replacement can be requested at the library desk.
+May I know library membership?,library_card,library_card,1.0,5.41,True,,True,Library membership is activated when you register and collect your library card.
+exam hall ticket,exam_hall_ticket,exam_hall_ticket,1.0,5.23,True,,True,Hall tickets are usually available on the student portal before exams. Download and print it.
+I want to know how to download hall ticket.,exam_hall_ticket,exam_hall_ticket,1.0,5.76,True,,True,You can download your hall ticket from the student portal under Exams/Hall Ticket.
+Could you explain hall ticket download?,exam_hall_ticket,exam_hall_ticket,1.0,5.5,True,,True,Hall tickets can be downloaded from the student portal under the exams section.
+Can you tell me what is passing mark??,exam_passing,exam_passing,1.0,5.5,True,,True,Passing marks depend on the course rules. Check the exam regulations or course handbook.
+Can you tell me passing marks?,exam_passing,exam_passing,1.0,5.45,True,,True,Passing marks vary by course and are stated in the exam regulations.
+Can you tell me how to apply for revaluation??,revaluation,revaluation,1.0,5.46,True,,True,Revaluation requests can be submitted through the exam portal within the announced deadline.
+Could you explain revaluation process?,revaluation,revaluation,1.0,5.6,True,,True,You can apply for revaluation via the student portal under Results/Revaluation.
+results announcement date?,results,results,1.0,5.23,True,,True,Results are typically published within a few weeks after exams. Notifications are sent when available.
+when will results come?,results,results,1.0,5.25,True,,True,Results are usually released within a few weeks after exams. Check the student portal for updates.
+Please tell me semester results date.?,results,results,1.0,5.51,True,,True,Semester result dates are announced after exams. Please check the portal for the latest update.
+What about what is the weather today?,unknown,unknown,1.0,11.05,True,,True,"I can help with university-related questions. Please ask about admissions, fees, hostel, exams, or scholarships."
+I want to know who is messi.?,unknown,unknown,1.0,11.03,True,,True,"I can help with university-related questions such as admissions, fees, hostel, exams, placements, and scholarships."
+Please tell me what departments are there.?,departments,departments,1.0,5.68,True,,True,"We offer the following departments/programs: CSE, ECE, Mechanical, Civil, EEE, Management. Which one would you like details about?"
+Could you explain list of departments??,departments,departments,1.0,5.58,True,,True,"We offer departments/programs such as CSE, ECE, Mechanical, Civil, EEE, and Management."
+available departments,departments,departments,1.0,5.07,True,,True,"Available departments include CSE, ECE, Mechanical, Civil, EEE, and Management."
+May I know available courses?,departments,departments,1.0,5.39,True,,True,"We offer courses/programs across departments like CSE, ECE, Mechanical, Civil, EEE, and Management."
+Help me with branches in the college.,departments,departments,1.0,5.45,True,,True,"Branches/departments available: CSE, ECE, Mechanical, Civil, EEE, Management."
+Could you explain show all branches?,departments,departments,1.0,5.54,True,,True,"Branches available: CSE, ECE, Mechanical, Civil, EEE, Management."
+What about courses offered?,departments,departments,1.0,5.26,True,,True,"Courses are offered under CSE, ECE, Mechanical, Civil, EEE, and Management departments."
+I want to know ece.,department_details,department_details,1.0,5.45,True,,True,"Electronics and Communication Engineering (ECE) focuses on electronics, communication systems, and embedded technologies."
+May I know mechanical??,department_details,department_details,1.0,5.28,True,,True,"Mechanical Engineering covers design, manufacturing, thermodynamics, and automation."
+What about civil??,department_details,department_details,1.0,5.18,True,,True,"Civil Engineering focuses on construction, structural design, and infrastructure development."
+Could you explain eee?,department_details,department_details,1.0,5.22,True,,True,"Electrical and Electronics Engineering covers power systems, control systems, and electrical machines."
+Could you explain management??,department_details,department_details,1.0,5.33,True,,True,"Management studies include business administration, finance, marketing, and human resources."
+students,student_info,student_info,1.0,5.05,True,,True,"Students can access timetable, attendance, results, fees, and announcements through the student portal."
+May I know student portal?,student_info,student_info,1.0,5.36,True,,True,"The student portal provides access to timetable, attendance, exam details, results, and fee payments."
+Could you explain student services?,student_info,student_info,1.0,5.32,True,,True,"Student services include academic support, counseling, library services, and placement guidance."
+I want to know student support.,student_info,student_info,1.0,5.38,True,,True,Student support is available through the student affairs office and the help desk portal.
+Help me with hostel cost.?,hostel,hostel,1.0,5.4,True,,True,Hostel cost depends on room type and services included. Check the hostel fee section for details.
+I want to know scholarship deadline.,scholarship,scholarship,1.0,5.55,True,,True,Scholarship deadlines are announced each academic year. You should apply before the closing date.
+Help me with How to contact.,contact,contact,1.0,5.6,True,,True,"You can contact support via email, phone, or submitting a query through the help desk portal."
+Can you tell me internship opportunities?,placements,placements,1.0,5.36,True,,True,Internships are encouraged and opportunities are shared through the placement portal.
+Help me with When do results come.,exam_dates,exam_dates,1.0,5.64,True,,True,Results are typically published within a few weeks after exams. Notifications are sent when they are available.
+Please tell me resume workshop.?,placements,placements,1.0,5.44,True,,True,Training workshops are conducted to help students prepare resumes and improve interview skills.
+Help me with late fee charges.?,library,library,1.0,5.5,True,,True,Late fees apply if books are returned after the due date. The charges are per day.
+Could you explain ebook access?,library,library,1.0,5.34,True,,True,Digital library services provide access to ebooks and research material.
+Could you explain CGPA for scholarship?,scholarship,scholarship,1.0,5.65,True,,True,Some scholarships require maintaining a minimum CGPA during the course of study.
+May I know How can I apply for admission?,admission,admission,1.0,5.77,True,,True,You can apply online through the admission portal by submitting the application form and required documents.
+Could you explain What is the fee structure?,fees,fees,1.0,5.58,True,,True,The fee structure varies by program and semester. You can check the breakdown in the fee section of the student portal.
+Help me with Office timings.,contact,contact,1.0,5.55,True,,True,Office hours are typically standard weekdays. Check the website for updated timing.
+May I know Do international students pay more?,fees,fees,1.0,5.6,True,,True,"Yes, international students may have a different fee policy. Details are usually mentioned under international admissions."
+Please tell me Do you provide placements.,placements,placements,1.0,5.64,True,,True,Placement assistance is provided through a dedicated placement cell that coordinates with companies.
+I want to know Is scholarship available.,scholarship,scholarship,1.0,5.61,True,,True,"Scholarships are offered based on merit, special categories, or financial need. Applications may require supporting documents."
+What about expense?,fees,fees,1.0,5.02,True,,True,"Overall expenses depend on tuition, hostel, and materials. Budget guidelines are available for students."
+What about How much is the course fee??,fees,fees,1.0,5.64,True,,True,Course fees depend on the type and duration of the program. You can check the estimated cost on the programs page.
+Help me with transport fee.?,transport,transport,1.0,5.4,True,,True,Transport fee depends on the selected route and is paid separately.
+I want to know bus service available.?,transport,transport,1.0,5.61,True,,True,Transport services cover major routes and require registration at the start of term.
+Help me with campus visit.,contact,contact,1.0,5.47,True,,True,You can schedule a campus visit through the booking form available in the visitor section.
+I want to know Visitors in hostel.,hostel,hostel,1.0,5.41,True,,True,Visitors are allowed during certain hours after registering at the security desk.
+May I know Is there any concession?,fees,fees,1.0,5.49,True,,True,Fee concessions or waivers may be offered based on merit or specific categories. You may be required to apply with supporting documents.
+Can you tell me semester fee??,fees,fees,1.0,5.51,True,,True,"Yes, fees are generally charged semester-wise and details are shared during enrollment."
+Is ID card required for exam?,exam_dates,exam_dates,1.0,5.55,True,,True,"Yes, students must carry ID cards and hall tickets to enter the exam hall."
+May I know parking availability??,transport,transport,1.0,5.44,True,,True,Parking space is available for registered vehicles with a parking pass.
+I want to know Average package.,placements,placements,1.0,5.56,True,,True,The average package varies by course and hiring industry. Reports are usually published annually.
+Please tell me hostel wifi.?,hostel,hostel,1.0,5.48,True,,True,Wi-Fi is available for students staying in the hostel. Speed and usage guidelines apply.
+Help me with Can I apply without exam.,admission,admission,1.0,5.74,True,,True,Some courses allow direct admission based on merit. Check eligibility rules for your selected program.
+What about Is fee refundable??,fees,fees,1.0,5.62,True,,True,Some part of the fee may be refundable depending on withdrawal timelines. Refund rules are listed in the policy section.
+Please tell me Reschedule exam.,exam_dates,exam_dates,1.0,5.6,True,,True,Exam rescheduling is allowed under specific valid circumstances and requires an official request.
+Can you tell me Is food included?,hostel,hostel,1.0,5.62,True,,True,Meals are provided under the hostel mess plan and are scheduled weekly.
+What about How long is exam duration?,exam_dates,exam_dates,1.0,5.63,True,,True,Most exams are around 2–3 hours depending on the course requirements.
+Help me with phone number.?,contact,contact,1.0,5.48,True,,True,Phone support is available during office hours. You can find the contact number on the contact us page.
+May I know what is the institution name?,institution_info,institution_info,1.0,5.65,True,,True,The institution name is XYZ.
+Help me with name of institution.?,institution_info,institution_info,1.0,5.44,True,,True,The institution name is XYZ .
+Help me with name of the institution.?,institution_info,institution_info,1.0,5.57,True,,True,The name of the institution is XYZ.
+Help me with institution.?,institution_info,institution_info,1.0,5.19,True,,True,The institution is known as XYZ.
+Could you explain institution name please??,institution_info,institution_info,1.0,5.5,True,,True,The institution name is XYZ.
+May I know XYZ meaning please??,institution_info,institution_info,1.0,5.46,True,,True,XYZ means Technical School of Innovation.
+I want to know how to pay semester fees.,fees,fees,1.0,5.74,True,,True,"You can pay your semester fees online through the student portal using UPI, net banking, or debit/credit card."
+how can I pay my fees?,fees,fees,1.0,5.56,True,,True,You can pay fees securely online through the student login portal.
+Help me with how to pay my sem fees.?,fees,fees,1.0,5.32,True,,True,You can pay your semester fees through the online student portal using your preferred payment method.
+Please tell me where do I pay the fees.,fees,fees,1.0,5.83,True,,True,Fees can be paid online or at the finance office if offline payment is required.
+I want to know can I pay fees online.?,fees,fees,1.0,5.71,True,,True,"Yes, online fee payment is available through the student portal."
+I want to know is offline payment available.?,fees,fees,1.0,5.75,True,,True,Offline fee payment may be available through bank deposit or cheque at the finance office.
+I want to know do you accept card payment.?,fees,fees,1.0,5.63,True,,True,"Yes, the finance department accepts card payments for fee transactions."
+Please tell me fee payment options.,fees,fees,1.0,5.48,True,,True,"Payment options include online banking, UPI, card, or direct submission depending on availability."
+how to pay tuition fee?,fees,fees,1.0,5.37,True,,True,Tuition fees can be paid through the official online fee payment portal.
+Please tell me how to pay course fee.,fees,fees,1.0,5.52,True,,True,Course fees should be paid online through your student login page.
+Can you tell me where to pay hostel fee?,fees,fees,1.0,5.77,True,,True,Hostel fees can be paid along with semester fees through the same online portal.
+bank transfer for fee?,fees,fees,1.0,5.19,True,,True,You may complete payment using bank transfer; ensure you upload the payment proof if required.
+Help me with fee payment receipt.,fees,fees,1.0,5.56,True,,True,Receipts are generated automatically after successful online payment and can be downloaded.
+department fees?,fees,fees,1.0,4.99,True,,True,Department fees vary based on the program and specialization.
+What about fees for department??,fees,fees,1.0,5.45,True,,True,Fees for a department depend on the chosen academic program.
+Can you tell me how much is department fee??,fees,fees,1.0,5.75,True,,True,Department fee amounts may vary; please refer to your program's fee structure.
+Help me with what is the dept fee.?,fees,fees,1.0,5.6,True,,True,Department fees are listed in the official fee structure.
+Can you tell me department course fee??,fees,fees,1.0,5.64,True,,True,Course fees differ by department and program type.
+I want to know dept course fees.,fees,fees,1.0,5.49,True,,True,Course fees for each department are provided in the fee brochure.
+college professor name,faculty_info,faculty_info,1.0,5.29,True,,True,"Our faculty includes highly qualified professionals such as Dr. Anjali Menon (Computer Science), Prof. Daniel Thomas (Engineering), and Dr. Meera Suresh (Management)."
+Could you explain professor details??,faculty_info,faculty_info,1.0,5.32,True,,True,"Some of our distinguished professors include Dr. Anjali Menon - PhD Computer Science, Prof. Daniel Thomas - M.Tech Engineering, and Dr. Meera Suresh - MBA and PhD Business Management."
+who are the professors?,faculty_info,faculty_info,1.0,5.29,True,,True,"The university faculty consists of experienced professors across departments including Dr. Anjali Menon (CS), Prof. Daniel Thomas (Engineering), and Dr. Meera Suresh (Business)."
+May I know faculty list?,faculty_info,faculty_info,1.0,5.37,True,,True,"Key faculty members include Dr. Anjali Menon – Head of Computer Science, Prof. Daniel Thomas – Senior Engineering Faculty, and Dr. Meera Suresh – Director of Business Studies."
+May I know professor contact?,faculty_info,faculty_info,1.0,5.69,True,,True,"You may contact professors through their official institutional email; for example, anjali.menon@xyz.edu, daniel.thomas@xyz.edu, and meera.suresh@xyz.edu."
+May I know department professor names??,faculty_info,faculty_info,1.0,5.62,True,,True,"Each department has professors like Dr. Anjali Menon (CS Dept), Prof. Daniel Thomas (Engineering Dept), and Dr. Meera Suresh (Business Dept)."
+Can you tell me staff details??,faculty_info,faculty_info,1.0,5.57,True,,True,"Administrative staff includes Mr. Salman Joseph (Registrar), Ms. Riya George (Finance Office), and Mr. Samuel Paul (Student Support)."
+Please tell me who teaches this course.?,faculty_info,faculty_info,1.0,5.49,True,,True,"Courses are typically handled by department specialists; for example, AI courses are taught by Dr. Anjali Menon and Business Strategy by Dr. Meera Suresh."
+Could you explain faculty profile?,faculty_info,faculty_info,1.0,5.46,True,,True,"Faculty profiles include qualifications, publications, and achievements. For example, Dr. Anjali Menon has published in multiple AI research journals."
+Help me with professors in computer science.?,faculty_info,faculty_info,1.0,5.42,True,,True,"The Computer Science department includes faculty like Dr. Anjali Menon (AI), Mr. Arjun Kumar (Networking), and Mrs. Leena Roy (Programming)."
+Could you explain HOD name??,faculty_info,faculty_info,1.0,5.36,True,,True,"The Head of Department is Dr. Anjali Menon for Computer Science, and Prof. Daniel Thomas for Engineering."
+What about principal name??,faculty_info,faculty_info,1.0,5.12,True,,True,The Principal of the institution is Dr. Naveen Radhakrishnan.
+Can you tell me dean name?,faculty_info,faculty_info,1.0,5.63,True,,True,The Academic Dean is Dr. Meera Suresh.
+I want to know director name.?,faculty_info,faculty_info,1.0,5.65,True,,True,The campus director is Mr. Samuel Paul.
+I want to know what qualification required for teachers.?,faculty_info,faculty_info,1.0,5.74,True,,True,University teachers generally require postgraduate degrees and teaching certifications.
+May I know what qualifications are required for teachers??,faculty_info,faculty_info,1.0,5.79,True,,True,A minimum postgraduate degree along with teaching certification is usually required.
+Can you tell me qualification needed for teachers??,faculty_info,faculty_info,1.0,5.51,True,,True,Teachers typically must have relevant degrees such as Master's or PhD depending on the subject.
+Help me with teacher qualification requirements.,faculty_info,faculty_info,1.0,5.61,True,,True,Qualification requirements differ by department; most require a Master's or higher.
+Help me with minimum qualification for professors.,faculty_info,faculty_info,1.0,5.68,True,,True,Universities often require a PhD or equivalent research experience for professor roles.
+May I know minimum qualification for teachers??,faculty_info,faculty_info,1.0,5.63,True,,True,A postgraduate degree and relevant training are required for teaching positions.
+Can you tell me qualification to become a teacher??,faculty_info,faculty_info,1.0,5.58,True,,True,"To become a university teacher, postgraduate education and subject specialization are required."
+Can you tell me name?,university_name,university_name,1.0,5.35,True,,True,The name of the university is XYZ University.
+Help me with uni name.,university_name,university_name,1.0,5.51,True,,True,The name of the university is XYZ University.
+name of uni?,university_name,university_name,1.0,5.26,True,,True,The name of the university is XYZ University.
+What about university name??,university_name,university_name,1.0,5.37,True,,True,The name of the university is XYZ University.
+What about what is the uni name?,university_name,university_name,1.0,5.67,True,,True,The name of the university is XYZ University.
+what's your uni name,university_name,university_name,1.0,5.5,True,,True,The name of the university is XYZ University.
+May I know official name of university??,university_name,university_name,1.0,5.5,True,,True,The official name of the university is XYZ University.
+Can you tell me good morning??,greeting,greeting,1.0,5.35,True,,True,"Hi! Ask me about admissions, fees, hostel, placements, exams, scholarships, transport, or contact details."
+Help me with good evening.?,greeting,greeting,1.0,5.25,True,,True,"Hi! Ask me about admissions, fees, hostel, placements, exams, scholarships, transport, or contact details."
+Could you explain good afternoon??,greeting,greeting,1.0,5.4,True,,True,"Hi! Ask me about admissions, fees, hostel, placements, exams, scholarships, transport, or contact details."
+class timetable,class_schedule,class_schedule,1.0,4.98,True,,True,You can view your class timetable in the student portal.
+Could you explain lecture schedule??,class_schedule,class_schedule,1.0,5.39,True,,True,Lecture schedules are published on the student portal in the timetable section.
+Could you explain weekly timetable?,class_schedule,class_schedule,1.0,5.36,True,,True,Weekly timetables are available on the student portal.
+Could you explain where can i see my timetable?,class_schedule,class_schedule,1.0,5.74,True,,True,You can see your timetable in the student portal under Timetable/Class Schedule.
+Help me with when do classes start.?,class_schedule,class_schedule,1.0,5.63,True,,True,Class start dates and schedules are announced before each semester on the student portal.
+Please tell me timetable for this semester.?,class_schedule,class_schedule,1.0,5.61,True,,True,Semester timetables are available in the student portal timetable section.
+What about class sdchule??,class_schedule,class_schedule,1.0,5.16,True,,True,Class schedules are available on the student portal under the timetable section.
+I want to know how to get library card.?,library_card,library_card,1.0,5.87,True,,True,Library cards are issued at the library counter after registration.
+May I know library card apply??,library_card,library_card,1.0,5.63,True,,True,You can apply for a library card at the library desk by submitting your student ID.
+Help me with lost my library card.?,library_card,library_card,1.0,5.64,True,,True,You can request a replacement library card at the library counter.
+Help me with replace library card.,library_card,library_card,1.0,5.53,True,,True,Library card replacement can be requested at the library desk.
+Can you tell me library membership?,library_card,library_card,1.0,5.39,True,,True,Library membership is activated when you register and collect your library card.
+Please tell me exam hall ticket.?,exam_hall_ticket,exam_hall_ticket,1.0,5.36,True,,True,Hall tickets are usually available on the student portal before exams. Download and print it.
+Could you explain hall ticket download??,exam_hall_ticket,exam_hall_ticket,1.0,5.56,True,,True,Hall tickets can be downloaded from the student portal under the exams section.
+What about what is passing mark??,exam_passing,exam_passing,1.0,5.54,True,,True,Passing marks depend on the course rules. Check the exam regulations or course handbook.
+May I know passing marks??,exam_passing,exam_passing,1.0,5.35,True,,True,Passing marks vary by course and are stated in the exam regulations.
+I want to know how to apply for revaluation.,revaluation,revaluation,1.0,5.44,True,,True,Revaluation requests can be submitted through the exam portal within the announced deadline.
+Can you tell me revaluation process??,revaluation,revaluation,1.0,5.66,True,,True,You can apply for revaluation via the student portal under Results/Revaluation.
+Can you tell me results announcement date??,results,results,1.0,5.55,True,,True,Results are typically published within a few weeks after exams. Notifications are sent when available.
+May I know when will results come??,results,results,1.0,5.59,True,,True,Results are usually released within a few weeks after exams. Check the student portal for updates.
+Could you explain how to check my results??,results,results,1.0,5.66,True,,True,You can check results in the student portal under Results.
+semester results date?,results,results,1.0,5.2,True,,True,Semester result dates are announced after exams. Please check the portal for the latest update.
+Could you explain tell me a joke?,unknown,unknown,1.0,11.04,True,,True,"I can help with university-related questions such as admissions, fees, hostel, exams, placements, and scholarships."
+Please tell me what is the weather today.,unknown,unknown,1.0,11.23,True,,True,"I can help with university-related questions. Please ask about admissions, fees, hostel, exams, or scholarships."
+Could you explain who is messi??,unknown,unknown,1.0,10.88,True,,True,"I can help with university-related questions such as admissions, fees, hostel, exams, placements, and scholarships."
+what departments are there?,departments,departments,1.0,5.18,True,,True,"We offer the following departments/programs: CSE, ECE, Mechanical, Civil, EEE, Management. Which one would you like details about?"
+What about list of departments??,departments,departments,1.0,5.48,True,,True,"We offer departments/programs such as CSE, ECE, Mechanical, Civil, EEE, and Management."
+What about available departments??,departments,departments,1.0,5.32,True,,True,"Available departments include CSE, ECE, Mechanical, Civil, EEE, and Management."
+I want to know available courses.?,departments,departments,1.0,5.51,True,,True,"We offer courses/programs across departments like CSE, ECE, Mechanical, Civil, EEE, and Management."
+Help me with what programs do you offer.?,departments,departments,1.0,5.47,True,,True,"Programs offered include CSE, ECE, Mechanical, Civil, EEE, and Management."
+branches in the college?,departments,departments,1.0,5.08,True,,True,"Branches/departments available: CSE, ECE, Mechanical, Civil, EEE, Management."
+May I know show all branches?,departments,departments,1.0,5.32,True,,True,"Branches available: CSE, ECE, Mechanical, Civil, EEE, Management."
+Help me with courses offered.?,departments,departments,1.0,5.27,True,,True,"Courses are offered under CSE, ECE, Mechanical, Civil, EEE, and Management departments."
+What about cse?,department_details,department_details,1.0,5.33,True,,True,"Computer Science Engineering (CSE) offers courses in programming, AI, data science, and software development."
+What about ece??,department_details,department_details,1.0,5.21,True,,True,"Electronics and Communication Engineering (ECE) focuses on electronics, communication systems, and embedded technologies."
+What about mechanical??,department_details,department_details,1.0,5.22,True,,True,"Mechanical Engineering covers design, manufacturing, thermodynamics, and automation."
+May I know eee?,department_details,department_details,1.0,5.48,True,,True,"Electrical and Electronics Engineering covers power systems, control systems, and electrical machines."
+Help me with management.?,department_details,department_details,1.0,5.3,True,,True,"Management studies include business administration, finance, marketing, and human resources."
+Can you tell me student??,student_info,student_info,1.0,5.42,True,,True,"Students can access timetable, attendance, results, fees, and announcements through the student portal."
+What about students??,student_info,student_info,1.0,5.14,True,,True,"Students can access timetable, attendance, results, fees, and announcements through the student portal."
+What about student portal?,student_info,student_info,1.0,5.09,True,,True,"The student portal provides access to timetable, attendance, exam details, results, and fee payments."
+Help me with student services.?,student_info,student_info,1.0,5.41,True,,True,"Student services include academic support, counseling, library services, and placement guidance."
+Please tell me student support.?,student_info,student_info,1.0,5.38,True,,True,Student support is available through the student affairs office and the help desk portal.
+Please tell me When are exams scheduled.?,exam_dates,exam_dates,1.0,5.63,True,,True,Exam schedules are announced before the start of each term and posted on the student portal.
+Please tell me What documents required.?,admission,admission,1.0,5.37,True,,True,"You usually need ID, prior academic certificates, photos, and any other documents listed in the requirement section."
+Please tell me How to contact.,contact,contact,1.0,5.57,True,,True,"You can contact support via email, phone, or submitting a query through the help desk portal."
+May I know When do results come??,exam_dates,exam_dates,1.0,5.67,True,,True,Results are typically published within a few weeks after exams. Notifications are sent when they are available.
+May I know resume workshop?,placements,placements,1.0,5.37,True,,True,Training workshops are conducted to help students prepare resumes and improve interview skills.
+Help me with late fee charges.,library,library,1.0,5.57,True,,True,Late fees apply if books are returned after the due date. The charges are per day.
+Help me with ebook access.?,library,library,1.0,5.34,True,,True,Digital library services provide access to ebooks and research material.
+Can you tell me CGPA for scholarship??,scholarship,scholarship,1.0,5.76,True,,True,Some scholarships require maintaining a minimum CGPA during the course of study.
+Could you explain How can I apply for admission?,admission,admission,1.0,5.81,True,,True,You can apply online through the admission portal by submitting the application form and required documents.
+What is the fee structure?,fees,fees,1.0,5.45,True,,True,The fee structure varies by program and semester. You can check the breakdown in the fee section of the student portal.
+Can you tell me Office timings??,contact,contact,1.0,5.61,True,,True,Office hours are typically standard weekdays. Check the website for updated timing.
+May I know Do international students pay more??,fees,fees,1.0,5.65,True,,True,"Yes, international students may have a different fee policy. Details are usually mentioned under international admissions."
+Help me with Do you provide placements.,placements,placements,1.0,5.44,True,,True,Placement assistance is provided through a dedicated placement cell that coordinates with companies.
+Can you tell me expense?,fees,fees,1.0,5.12,True,,True,"Overall expenses depend on tuition, hostel, and materials. Budget guidelines are available for students."
+What about How to apply for scholarship??,scholarship,scholarship,1.0,5.59,True,,True,You can apply for scholarships during admission or through the scholarship section with the required documents.
+I want to know Is hostel available.?,hostel,hostel,1.0,5.65,True,,True,"Yes, hostel accommodation is available and applications can be submitted through the student portal."
+May I know When is last date to apply??,admission,admission,1.0,5.73,True,,True,Application deadlines are announced for each intake. The most recent date can be viewed in the admission schedule.
+transport fee?,transport,transport,1.0,5.13,True,,True,Transport fee depends on the selected route and is paid separately.
+Can you tell me campus visit??,contact,contact,1.0,5.58,True,,True,You can schedule a campus visit through the booking form available in the visitor section.
+Please tell me Visitors in hostel.?,hostel,hostel,1.0,5.43,True,,True,Visitors are allowed during certain hours after registering at the security desk.
+Please tell me management quota available.?,admission,admission,1.0,5.54,True,,True,Limited seats may be available under special categories. Eligibility and process may differ.
+Could you explain semester fee??,fees,fees,1.0,5.22,True,,True,"Yes, fees are generally charged semester-wise and details are shared during enrollment."
+Help me with Is ID card required for exam.,exam_dates,exam_dates,1.0,5.71,True,,True,"Yes, students must carry ID cards and hall tickets to enter the exam hall."
+parking availability,transport,transport,1.0,5.21,True,,True,Parking space is available for registered vehicles with a parking pass.
+Help me with Average package.?,placements,placements,1.0,5.38,True,,True,The average package varies by course and hiring industry. Reports are usually published annually.
+Can you tell me hostel wifi??,hostel,hostel,1.0,5.61,True,,True,Wi-Fi is available for students staying in the hostel. Speed and usage guidelines apply.
+What about Can I apply without exam??,admission,admission,1.0,6.07,True,,True,Some courses allow direct admission based on merit. Check eligibility rules for your selected program.
+Please tell me Is fee refundable.?,fees,fees,1.0,5.5,True,,True,Some part of the fee may be refundable depending on withdrawal timelines. Refund rules are listed in the policy section.
+Could you explain Is food included?,hostel,hostel,1.0,5.54,True,,True,Meals are provided under the hostel mess plan and are scheduled weekly.
+Can you tell me library timing??,library,library,1.0,5.48,True,,True,The library operates during extended hours on weekdays and limited hours during weekends.
+What about phone number?,contact,contact,1.0,5.32,True,,True,Phone support is available during office hours. You can find the contact number on the contact us page.
+Help me with what is the institution name.,institution_info,institution_info,1.0,5.64,True,,True,The institution name is XYZ.
+Can you tell me name of institution?,institution_info,institution_info,1.0,5.62,True,,True,The institution name is XYZ .
+What about name of the institution??,institution_info,institution_info,1.0,5.37,True,,True,The name of the institution is XYZ.
+Please tell me institution name please.,institution_info,institution_info,1.0,5.56,True,,True,The institution name is XYZ.
+Help me with XYZ institution name.,institution_info,institution_info,1.0,5.66,True,,True,The institution is commonly called XYZ.
+Please tell me how to pay semester fees.?,fees,fees,1.0,5.6,True,,True,"You can pay your semester fees online through the student portal using UPI, net banking, or debit/credit card."
+Could you explain how can I pay my fees?,fees,fees,1.0,5.57,True,,True,You can pay fees securely online through the student login portal.
+Can you tell me how to pay my sem fees??,fees,fees,1.0,5.39,True,,True,You can pay your semester fees through the online student portal using your preferred payment method.
+where do I pay the fees,fees,fees,1.0,5.45,True,,True,Fees can be paid online or at the finance office if offline payment is required.
+Please tell me can I pay fees online.?,fees,fees,1.0,5.66,True,,True,"Yes, online fee payment is available through the student portal."
+Please tell me is offline payment available.?,fees,fees,1.0,5.69,True,,True,Offline fee payment may be available through bank deposit or cheque at the finance office.
+Please tell me do you accept card payment.,fees,fees,1.0,5.64,True,,True,"Yes, the finance department accepts card payments for fee transactions."
+I want to know how to pay tuition fee.,fees,fees,1.0,5.77,True,,True,Tuition fees can be paid through the official online fee payment portal.
+Could you explain how to pay course fee?,fees,fees,1.0,5.53,True,,True,Course fees should be paid online through your student login page.
+May I know can I pay fee in installments??,fees,fees,1.0,5.39,True,,True,Installment options may be available depending on university policy; contact finance office for eligibility.
+May I know bank transfer for fee?,fees,fees,1.0,5.42,True,,True,You may complete payment using bank transfer; ensure you upload the payment proof if required.
+I want to know fee payment receipt.?,fees,fees,1.0,5.64,True,,True,Receipts are generated automatically after successful online payment and can be downloaded.
+May I know is late payment allowed??,fees,fees,1.0,5.61,True,,True,Late payment may be allowed with penalty charges; please check the fee policy.
+Could you explain department fees?,fees,fees,1.0,5.41,True,,True,Department fees vary based on the program and specialization.
+What about dept fees?,fees,fees,1.0,5.28,True,,True,Department fees depend on the course you are enrolled in.
+I want to know fees for department.,fees,fees,1.0,5.55,True,,True,Fees for a department depend on the chosen academic program.
+Please tell me how much is department fee.,fees,fees,1.0,5.63,True,,True,Department fee amounts may vary; please refer to your program's fee structure.
+what is the dept fee,fees,fees,1.0,5.46,True,,True,Department fees are listed in the official fee structure.
+Help me with department course fee.?,fees,fees,1.0,5.37,True,,True,Course fees differ by department and program type.
+Can you tell me dept course fees?,fees,fees,1.0,5.57,True,,True,Course fees for each department are provided in the fee brochure.
+Can you tell me college professor name??,faculty_info,faculty_info,1.0,5.59,True,,True,"Our faculty includes highly qualified professionals such as Dr. Anjali Menon (Computer Science), Prof. Daniel Thomas (Engineering), and Dr. Meera Suresh (Management)."
+Please tell me who are the professors.,faculty_info,faculty_info,1.0,5.64,True,,True,"The university faculty consists of experienced professors across departments including Dr. Anjali Menon (CS), Prof. Daniel Thomas (Engineering), and Dr. Meera Suresh (Business)."
+Can you tell me faculty list?,faculty_info,faculty_info,1.0,5.41,True,,True,"Key faculty members include Dr. Anjali Menon – Head of Computer Science, Prof. Daniel Thomas – Senior Engineering Faculty, and Dr. Meera Suresh – Director of Business Studies."
+I want to know teachers information.,faculty_info,faculty_info,1.0,5.44,True,,True,"Our teaching staff includes specialists such as Dr. Anjali Menon (AI & Data Science), Prof. Daniel Thomas (Mechanical & Robotics), and Dr. Meera Suresh (Business Strategy)."
+Help me with professor contact.,faculty_info,faculty_info,1.0,5.15,True,,True,"You may contact professors through their official institutional email; for example, anjali.menon@xyz.edu, daniel.thomas@xyz.edu, and meera.suresh@xyz.edu."
+What about department professor names??,faculty_info,faculty_info,1.0,5.39,True,,True,"Each department has professors like Dr. Anjali Menon (CS Dept), Prof. Daniel Thomas (Engineering Dept), and Dr. Meera Suresh (Business Dept)."
+faculty profile?,faculty_info,faculty_info,1.0,5.56,True,,True,"Faculty profiles include qualifications, publications, and achievements. For example, Dr. Anjali Menon has published in multiple AI research journals."
+Can you tell me professors in computer science?,faculty_info,faculty_info,1.0,5.51,True,,True,"The Computer Science department includes faculty like Dr. Anjali Menon (AI), Mr. Arjun Kumar (Networking), and Mrs. Leena Roy (Programming)."
+Help me with HOD name.,faculty_info,faculty_info,1.0,5.5,True,,True,"The Head of Department is Dr. Anjali Menon for Computer Science, and Prof. Daniel Thomas for Engineering."
+Please tell me principal name.?,faculty_info,faculty_info,1.0,5.42,True,,True,The Principal of the institution is Dr. Naveen Radhakrishnan.
+May I know dean name?,faculty_info,faculty_info,1.0,5.41,True,,True,The Academic Dean is Dr. Meera Suresh.
+Please tell me director name.,faculty_info,faculty_info,1.0,5.35,True,,True,The campus director is Mr. Samuel Paul.
+May I know what qualification required for teachers??,faculty_info,faculty_info,1.0,5.48,True,,True,University teachers generally require postgraduate degrees and teaching certifications.
+what qualifications are required for teachers,faculty_info,faculty_info,1.0,5.47,True,,True,A minimum postgraduate degree along with teaching certification is usually required.
+qualification needed for teachers?,faculty_info,faculty_info,1.0,5.29,True,,True,Teachers typically must have relevant degrees such as Master's or PhD depending on the subject.
+Please tell me teacher qualification requirements.?,faculty_info,faculty_info,1.0,5.52,True,,True,Qualification requirements differ by department; most require a Master's or higher.
+Could you explain minimum qualification for teachers??,faculty_info,faculty_info,1.0,5.67,True,,True,A postgraduate degree and relevant training are required for teaching positions.
+What about name?,university_name,university_name,1.0,5.05,True,,True,The name of the university is XYZ University.
+May I know uni name??,university_name,university_name,1.0,5.5,True,,True,The name of the university is XYZ University.
+May I know name of uni??,university_name,university_name,1.0,5.57,True,,True,The name of the university is XYZ University.
+I want to know university name.,university_name,university_name,1.0,5.54,True,,True,The name of the university is XYZ University.
+Could you explain what is the uni name??,university_name,university_name,1.0,5.84,True,,True,The name of the university is XYZ University.
+Help me with what's your uni name.?,university_name,university_name,1.0,5.71,True,,True,The name of the university is XYZ University.
+What about what is your university name??,university_name,university_name,1.0,5.66,True,,True,The name of the university is XYZ University.
+Help me with official name of university.?,university_name,university_name,1.0,5.58,True,,True,The official name of the university is XYZ University.
+good morning?,greeting,greeting,1.0,5.07,True,,True,"Hi! Ask me about admissions, fees, hostel, placements, exams, scholarships, transport, or contact details."
+May I know good evening??,greeting,greeting,1.0,5.42,True,,True,"Hi! Ask me about admissions, fees, hostel, placements, exams, scholarships, transport, or contact details."
+What about good afternoon?,greeting,greeting,1.0,5.29,True,,True,"Hi! Ask me about admissions, fees, hostel, placements, exams, scholarships, transport, or contact details."
+Could you explain class schedule?,class_schedule,class_schedule,1.0,5.3,True,,True,Class schedules are available on the student portal under the timetable section.
+Help me with class timetable.,class_schedule,class_schedule,1.0,5.42,True,,True,You can view your class timetable in the student portal.
+Help me with lecture schedule.?,class_schedule,class_schedule,1.0,5.42,True,,True,Lecture schedules are published on the student portal in the timetable section.
+Can you tell me weekly timetable?,class_schedule,class_schedule,1.0,5.54,True,,True,Weekly timetables are available on the student portal.
+Help me with where can i see my timetable.?,class_schedule,class_schedule,1.0,5.75,True,,True,You can see your timetable in the student portal under Timetable/Class Schedule.
+Please tell me timetable for this semester.,class_schedule,class_schedule,1.0,5.47,True,,True,Semester timetables are available in the student portal timetable section.
+May I know class sdchule?,class_schedule,class_schedule,1.0,5.57,True,,True,Class schedules are available on the student portal under the timetable section.
+May I know today class schedule?,class_schedule,class_schedule,1.0,5.4,True,,True,Please check the student portal timetable section for today’s class schedule.
+Please tell me how to get library card.?,library_card,library_card,1.0,5.64,True,,True,Library cards are issued at the library counter after registration.
+I want to know lost my library card.?,library_card,library_card,1.0,5.62,True,,True,You can request a replacement library card at the library counter.
+I want to know replace library card.,library_card,library_card,1.0,5.67,True,,True,Library card replacement can be requested at the library desk.
+Help me with library membership.,library_card,library_card,1.0,5.41,True,,True,Library membership is activated when you register and collect your library card.
+What about exam hall ticket?,exam_hall_ticket,exam_hall_ticket,1.0,5.44,True,,True,Hall tickets are usually available on the student portal before exams. Download and print it.
+May I know how to download hall ticket??,exam_hall_ticket,exam_hall_ticket,1.0,5.64,True,,True,You can download your hall ticket from the student portal under Exams/Hall Ticket.
+what is passing mark,exam_passing,exam_passing,1.0,5.19,True,,True,Passing marks depend on the course rules. Check the exam regulations or course handbook.
+Help me with passing marks.?,exam_passing,exam_passing,1.0,5.26,True,,True,Passing marks vary by course and are stated in the exam regulations.
+What about revaluation process?,revaluation,revaluation,1.0,5.34,True,,True,You can apply for revaluation via the student portal under Results/Revaluation.
+What about results announcement date??,results,results,1.0,5.34,True,,True,Results are typically published within a few weeks after exams. Notifications are sent when available.
+Please tell me when will results come.?,results,results,1.0,5.76,True,,True,Results are usually released within a few weeks after exams. Check the student portal for updates.
+May I know how to check my results??,results,results,1.0,5.63,True,,True,You can check results in the student portal under Results.
+Could you explain result recheck process?,results,results,1.0,5.66,True,,True,Recheck/revaluation options are available via the student portal under Results.
+What about semester results date??,results,results,1.0,5.36,True,,True,Semester result dates are announced after exams. Please check the portal for the latest update.
+Please tell me tell me a joke.?,unknown,unknown,1.0,11.04,True,,True,"I can help with university-related questions such as admissions, fees, hostel, exams, placements, and scholarships."
+Help me with who is messi.,unknown,unknown,1.0,11.22,True,,True,"I can help with university-related questions such as admissions, fees, hostel, exams, placements, and scholarships."
+Could you explain what departments are there??,departments,departments,1.0,5.64,True,,True,"We offer the following departments/programs: CSE, ECE, Mechanical, Civil, EEE, Management. Which one would you like details about?"
+May I know available departments??,departments,departments,1.0,5.25,True,,True,"Available departments include CSE, ECE, Mechanical, Civil, EEE, and Management."
+available courses,departments,departments,1.0,5.18,True,,True,"We offer courses/programs across departments like CSE, ECE, Mechanical, Civil, EEE, and Management."
+Help me with what programs do you offer.,departments,departments,1.0,5.64,True,,True,"Programs offered include CSE, ECE, Mechanical, Civil, EEE, and Management."
+What about branches in the college??,departments,departments,1.0,5.67,True,,True,"Branches/departments available: CSE, ECE, Mechanical, Civil, EEE, Management."
+show all branches?,departments,departments,1.0,4.99,True,,True,"Branches available: CSE, ECE, Mechanical, Civil, EEE, Management."
+Please tell me cse.,department_details,department_details,1.0,5.27,True,,True,"Computer Science Engineering (CSE) offers courses in programming, AI, data science, and software development."
+Please tell me ece.,department_details,department_details,1.0,5.44,True,,True,"Electronics and Communication Engineering (ECE) focuses on electronics, communication systems, and embedded technologies."
+Can you tell me civil??,department_details,department_details,1.0,5.38,True,,True,"Civil Engineering focuses on construction, structural design, and infrastructure development."
+Help me with eee.?,department_details,department_details,1.0,5.36,True,,True,"Electrical and Electronics Engineering covers power systems, control systems, and electrical machines."
+management,department_details,department_details,1.0,5.15,True,,True,"Management studies include business administration, finance, marketing, and human resources."
+May I know student?,student_info,student_info,1.0,5.31,True,,True,"Students can access timetable, attendance, results, fees, and announcements through the student portal."
+Help me with students.?,student_info,student_info,1.0,5.12,True,,True,"Students can access timetable, attendance, results, fees, and announcements through the student portal."
+Can you tell me student portal??,student_info,student_info,1.0,5.47,True,,True,"The student portal provides access to timetable, attendance, exam details, results, and fee payments."
+Could you explain student support??,student_info,student_info,1.0,5.38,True,,True,Student support is available through the student affairs office and the help desk portal.
+Please tell me scholarship deadline.?,scholarship,scholarship,1.0,5.39,True,,True,Scholarship deadlines are announced each academic year. You should apply before the closing date.
+What about Do you accept international students?,admission,admission,1.0,5.71,True,,True,"Yes, international applicants are welcome and may require a passport and visa documents during the process."
+Could you explain What documents required?,admission,admission,1.0,5.6,True,,True,"You usually need ID, prior academic certificates, photos, and any other documents listed in the requirement section."
+Could you explain internship opportunities?,placements,placements,1.0,5.43,True,,True,Internships are encouraged and opportunities are shared through the placement portal.
+May I know late fee charges??,library,library,1.0,5.57,True,,True,Late fees apply if books are returned after the due date. The charges are per day.
+May I know ebook access?,library,library,1.0,5.39,True,,True,Digital library services provide access to ebooks and research material.
+Help me with CGPA for scholarship.,scholarship,scholarship,1.0,5.63,True,,True,Some scholarships require maintaining a minimum CGPA during the course of study.
+Can you tell me How can I apply for admission??,admission,admission,1.0,5.39,True,,True,You can apply online through the admission portal by submitting the application form and required documents.
+Please tell me Office timings.,contact,contact,1.0,5.61,True,,True,Office hours are typically standard weekdays. Check the website for updated timing.
+I want to know Do you provide placements.?,placements,placements,1.0,5.82,True,,True,Placement assistance is provided through a dedicated placement cell that coordinates with companies.
+I want to know expense.,fees,fees,1.0,5.41,True,,True,"Overall expenses depend on tuition, hostel, and materials. Budget guidelines are available for students."
+How to apply for scholarship?,scholarship,scholarship,1.0,5.35,True,,True,You can apply for scholarships during admission or through the scholarship section with the required documents.
+Please tell me Is hostel available.,hostel,hostel,1.0,5.43,True,,True,"Yes, hostel accommodation is available and applications can be submitted through the student portal."
+May I know bus service available??,transport,transport,1.0,5.59,True,,True,Transport services cover major routes and require registration at the start of term.
+What about campus visit?,contact,contact,1.0,5.27,True,,True,You can schedule a campus visit through the booking form available in the visitor section.
+Can you tell me Visitors in hostel??,hostel,hostel,1.0,5.6,True,,True,Visitors are allowed during certain hours after registering at the security desk.
+Help me with Is there any concession.,fees,fees,1.0,5.64,True,,True,Fee concessions or waivers may be offered based on merit or specific categories. You may be required to apply with supporting documents.
+May I know management quota available??,admission,admission,1.0,5.42,True,,True,Limited seats may be available under special categories. Eligibility and process may differ.
+Please tell me Is ID card required for exam.,exam_dates,exam_dates,1.0,5.7,True,,True,"Yes, students must carry ID cards and hall tickets to enter the exam hall."
+Please tell me parking availability.?,transport,transport,1.0,5.41,True,,True,Parking space is available for registered vehicles with a parking pass.
+Please tell me Can I apply without exam.?,admission,admission,1.0,5.58,True,,True,Some courses allow direct admission based on merit. Check eligibility rules for your selected program.
+I want to know Is fee refundable.?,fees,fees,1.0,5.6,True,,True,Some part of the fee may be refundable depending on withdrawal timelines. Refund rules are listed in the policy section.
+Could you explain Reschedule exam?,exam_dates,exam_dates,1.0,5.59,True,,True,Exam rescheduling is allowed under specific valid circumstances and requires an official request.
+Could you explain How long is exam duration??,exam_dates,exam_dates,1.0,5.57,True,,True,Most exams are around 2–3 hours depending on the course requirements.
+Could you explain library timing?,library,library,1.0,5.4,True,,True,The library operates during extended hours on weekdays and limited hours during weekends.
+Can you tell me phone number??,contact,contact,1.0,5.43,True,,True,Phone support is available during office hours. You can find the contact number on the contact us page.
+Please tell me name of institution.?,institution_info,institution_info,1.0,5.43,True,,True,The institution name is XYZ .
+Help me with name of the institution.,institution_info,institution_info,1.0,5.74,True,,True,The name of the institution is XYZ.
+institution,institution_info,institution_info,1.0,4.97,True,,True,The institution is known as XYZ.
+institution name please?,institution_info,institution_info,1.0,5.08,True,,True,The institution name is XYZ.
+What about XYZ meaning please?,institution_info,institution_info,1.0,5.55,True,,True,XYZ means Technical School of Innovation.
+how to pay semester fees?,fees,fees,1.0,5.23,True,,True,"You can pay your semester fees online through the student portal using UPI, net banking, or debit/credit card."
+What about where do I pay the fees??,fees,fees,1.0,5.76,True,,True,Fees can be paid online or at the finance office if offline payment is required.
+Can you tell me can I pay fees online?,fees,fees,1.0,5.78,True,,True,"Yes, online fee payment is available through the student portal."
+May I know do you accept card payment??,fees,fees,1.0,5.68,True,,True,"Yes, the finance department accepts card payments for fee transactions."
+Help me with fee payment options.,fees,fees,1.0,5.38,True,,True,"Payment options include online banking, UPI, card, or direct submission depending on availability."
+Help me with how to pay tuition fee.,fees,fees,1.0,5.81,True,,True,Tuition fees can be paid through the official online fee payment portal.
+Help me with how to pay course fee.,fees,fees,1.0,5.67,True,,True,Course fees should be paid online through your student login page.
+Help me with can I pay fee in installments.,fees,fees,1.0,5.4,True,,True,Installment options may be available depending on university policy; contact finance office for eligibility.
+Please tell me where to pay hostel fee.,fees,fees,1.0,5.58,True,,True,Hostel fees can be paid along with semester fees through the same online portal.
+Can you tell me bank transfer for fee??,fees,fees,1.0,5.89,True,,True,You may complete payment using bank transfer; ensure you upload the payment proof if required.
+May I know fee payment receipt??,fees,fees,1.0,5.44,True,,True,Receipts are generated automatically after successful online payment and can be downloaded.
+Can you tell me department fees??,fees,fees,1.0,5.49,True,,True,Department fees vary based on the program and specialization.
+Please tell me department course fee.?,fees,fees,1.0,5.51,True,,True,Course fees differ by department and program type.
+May I know dept course fees??,fees,fees,1.0,5.38,True,,True,Course fees for each department are provided in the fee brochure.
+Could you explain college professor name??,faculty_info,faculty_info,1.0,5.39,True,,True,"Our faculty includes highly qualified professionals such as Dr. Anjali Menon (Computer Science), Prof. Daniel Thomas (Engineering), and Dr. Meera Suresh (Management)."
+I want to know faculty list.?,faculty_info,faculty_info,1.0,5.22,True,,True,"Key faculty members include Dr. Anjali Menon – Head of Computer Science, Prof. Daniel Thomas – Senior Engineering Faculty, and Dr. Meera Suresh – Director of Business Studies."
+teachers information?,faculty_info,faculty_info,1.0,5.21,True,,True,"Our teaching staff includes specialists such as Dr. Anjali Menon (AI & Data Science), Prof. Daniel Thomas (Mechanical & Robotics), and Dr. Meera Suresh (Business Strategy)."
+May I know professor contact??,faculty_info,faculty_info,1.0,5.52,True,,True,"You may contact professors through their official institutional email; for example, anjali.menon@xyz.edu, daniel.thomas@xyz.edu, and meera.suresh@xyz.edu."
+staff details,faculty_info,faculty_info,1.0,5.13,True,,True,"Administrative staff includes Mr. Salman Joseph (Registrar), Ms. Riya George (Finance Office), and Mr. Samuel Paul (Student Support)."
+What about who teaches this course??,faculty_info,faculty_info,1.0,5.54,True,,True,"Courses are typically handled by department specialists; for example, AI courses are taught by Dr. Anjali Menon and Business Strategy by Dr. Meera Suresh."
+What about professors in computer science??,faculty_info,faculty_info,1.0,5.35,True,,True,"The Computer Science department includes faculty like Dr. Anjali Menon (AI), Mr. Arjun Kumar (Networking), and Mrs. Leena Roy (Programming)."
+What about HOD name??,faculty_info,faculty_info,1.0,5.21,True,,True,"The Head of Department is Dr. Anjali Menon for Computer Science, and Prof. Daniel Thomas for Engineering."
+I want to know principal name.?,faculty_info,faculty_info,1.0,5.3,True,,True,The Principal of the institution is Dr. Naveen Radhakrishnan.
+Could you explain dean name??,faculty_info,faculty_info,1.0,5.18,True,,True,The Academic Dean is Dr. Meera Suresh.
+May I know director name?,faculty_info,faculty_info,1.0,5.38,True,,True,The campus director is Mr. Samuel Paul.
+Could you explain what qualification required for teachers?,faculty_info,faculty_info,1.0,5.75,True,,True,University teachers generally require postgraduate degrees and teaching certifications.
+Can you tell me what qualifications are required for teachers??,faculty_info,faculty_info,1.0,5.35,True,,True,A minimum postgraduate degree along with teaching certification is usually required.
+Help me with teacher qualification requirements.?,faculty_info,faculty_info,1.0,5.54,True,,True,Qualification requirements differ by department; most require a Master's or higher.
+I want to know minimum qualification for teachers.,faculty_info,faculty_info,1.0,5.48,True,,True,A postgraduate degree and relevant training are required for teaching positions.
+Please tell me name university.?,university_name,university_name,1.0,5.35,True,,True,The name of the university is XYZ University.
+Help me with university name.?,university_name,university_name,1.0,5.38,True,,True,The name of the university is XYZ University.
+May I know what's your uni name?,university_name,university_name,1.0,5.87,True,,True,The name of the university is XYZ University.
+which university is this?,university_name,university_name,1.0,5.01,True,,True,This is XYZ University.
+Can you tell me official name of university?,university_name,university_name,1.0,5.65,True,,True,The official name of the university is XYZ University.
+Could you explain good morning?,greeting,greeting,1.0,5.53,True,,True,"Hi! Ask me about admissions, fees, hostel, placements, exams, scholarships, transport, or contact details."
+good evening?,greeting,greeting,1.0,4.99,True,,True,"Hi! Ask me about admissions, fees, hostel, placements, exams, scholarships, transport, or contact details."
+Could you explain good afternoon?,greeting,greeting,1.0,5.42,True,,True,"Hi! Ask me about admissions, fees, hostel, placements, exams, scholarships, transport, or contact details."
+I want to know class schedule.,class_schedule,class_schedule,1.0,5.71,True,,True,Class schedules are available on the student portal under the timetable section.
+May I know class timetable??,class_schedule,class_schedule,1.0,5.26,True,,True,You can view your class timetable in the student portal.
+I want to know weekly timetable.?,class_schedule,class_schedule,1.0,5.41,True,,True,Weekly timetables are available on the student portal.
+Can you tell me where can i see my timetable??,class_schedule,class_schedule,1.0,5.41,True,,True,You can see your timetable in the student portal under Timetable/Class Schedule.
+I want to know class sdchule.?,class_schedule,class_schedule,1.0,5.7,True,,True,Class schedules are available on the student portal under the timetable section.
+how to get library card,library_card,library_card,1.0,5.28,True,,True,Library cards are issued at the library counter after registration.
+I want to know library card apply.?,library_card,library_card,1.0,5.65,True,,True,You can apply for a library card at the library desk by submitting your student ID.
+May I know lost my library card??,library_card,library_card,1.0,5.48,True,,True,You can request a replacement library card at the library counter.
+Help me with exam hall ticket.?,exam_hall_ticket,exam_hall_ticket,1.0,5.57,True,,True,Hall tickets are usually available on the student portal before exams. Download and print it.
+Could you explain how to download hall ticket?,exam_hall_ticket,exam_hall_ticket,1.0,5.58,True,,True,You can download your hall ticket from the student portal under Exams/Hall Ticket.
+I want to know hall ticket download.,exam_hall_ticket,exam_hall_ticket,1.0,5.65,True,,True,Hall tickets can be downloaded from the student portal under the exams section.
+Could you explain what is passing mark??,exam_passing,exam_passing,1.0,5.83,True,,True,Passing marks depend on the course rules. Check the exam regulations or course handbook.
+Could you explain how to apply for revaluation?,revaluation,revaluation,1.0,5.44,True,,True,Revaluation requests can be submitted through the exam portal within the announced deadline.
+I want to know revaluation process.,revaluation,revaluation,1.0,5.65,True,,True,You can apply for revaluation via the student portal under Results/Revaluation.
+May I know results announcement date??,results,results,1.0,5.58,True,,True,Results are typically published within a few weeks after exams. Notifications are sent when available.
+Help me with when will results come.?,results,results,1.0,5.45,True,,True,Results are usually released within a few weeks after exams. Check the student portal for updates.
+What about semester results date?,results,results,1.0,5.43,True,,True,Semester result dates are announced after exams. Please check the portal for the latest update.
+Could you explain what is the weather today?,unknown,unknown,1.0,11.31,True,,True,"I can help with university-related questions. Please ask about admissions, fees, hostel, exams, or scholarships."
+Can you tell me who is messi??,unknown,unknown,1.0,11.28,True,,True,"I can help with university-related questions such as admissions, fees, hostel, exams, placements, and scholarships."
+May I know what departments are there?,departments,departments,1.0,5.82,True,,True,"We offer the following departments/programs: CSE, ECE, Mechanical, Civil, EEE, Management. Which one would you like details about?"
+Could you explain available courses??,departments,departments,1.0,5.45,True,,True,"We offer courses/programs across departments like CSE, ECE, Mechanical, Civil, EEE, and Management."
+I want to know what programs do you offer.?,departments,departments,1.0,5.81,True,,True,"Programs offered include CSE, ECE, Mechanical, Civil, EEE, and Management."
+I want to know branches in the college.,departments,departments,1.0,5.58,True,,True,"Branches/departments available: CSE, ECE, Mechanical, Civil, EEE, Management."
+Help me with courses offered.,departments,departments,1.0,5.44,True,,True,"Courses are offered under CSE, ECE, Mechanical, Civil, EEE, and Management departments."
+Can you tell me cse?,department_details,department_details,1.0,5.54,True,,True,"Computer Science Engineering (CSE) offers courses in programming, AI, data science, and software development."
+Please tell me mechanical.?,department_details,department_details,1.0,5.47,True,,True,"Mechanical Engineering covers design, manufacturing, thermodynamics, and automation."
+May I know civil??,department_details,department_details,1.0,5.37,True,,True,"Civil Engineering focuses on construction, structural design, and infrastructure development."
+I want to know eee.,department_details,department_details,1.0,5.42,True,,True,"Electrical and Electronics Engineering covers power systems, control systems, and electrical machines."
+student,student_info,student_info,1.0,5.08,True,,True,"Students can access timetable, attendance, results, fees, and announcements through the student portal."
+Can you tell me students?,student_info,student_info,1.0,5.34,True,,True,"Students can access timetable, attendance, results, fees, and announcements through the student portal."
+I want to know student portal.?,student_info,student_info,1.0,5.53,True,,True,"The student portal provides access to timetable, attendance, exam details, results, and fee payments."
+student services,student_info,student_info,1.0,5.2,True,,True,"Student services include academic support, counseling, library services, and placement guidance."
+Please tell me hostel cost.,hostel,hostel,1.0,5.5,True,,True,Hostel cost depends on room type and services included. Check the hostel fee section for details.
+scholarship deadline,scholarship,scholarship,1.0,5.25,True,,True,Scholarship deadlines are announced each academic year. You should apply before the closing date.
+Please tell me When are exams scheduled.,exam_dates,exam_dates,1.0,5.7,True,,True,Exam schedules are announced before the start of each term and posted on the student portal.
+How to contact?,contact,contact,1.0,5.01,True,,True,"You can contact support via email, phone, or submitting a query through the help desk portal."
+Help me with When do results come.?,exam_dates,exam_dates,1.0,5.52,True,,True,Results are typically published within a few weeks after exams. Notifications are sent when they are available.
+Please tell me late fee charges.,library,library,1.0,5.58,True,,True,Late fees apply if books are returned after the due date. The charges are per day.
+May I know ebook access??,library,library,1.0,5.49,True,,True,Digital library services provide access to ebooks and research material.
+I want to know Do international students pay more.?,fees,fees,1.0,5.87,True,,True,"Yes, international students may have a different fee policy. Details are usually mentioned under international admissions."
+What about Do you provide placements?,placements,placements,1.0,5.52,True,,True,Placement assistance is provided through a dedicated placement cell that coordinates with companies.
+Help me with Is scholarship available.?,scholarship,scholarship,1.0,5.66,True,,True,"Scholarships are offered based on merit, special categories, or financial need. Applications may require supporting documents."
+Can you tell me expense??,fees,fees,1.0,5.51,True,,True,"Overall expenses depend on tuition, hostel, and materials. Budget guidelines are available for students."
+Please tell me How to apply for scholarship.?,scholarship,scholarship,1.0,5.68,True,,True,You can apply for scholarships during admission or through the scholarship section with the required documents.
+What about Is hostel available??,hostel,hostel,1.0,5.45,True,,True,"Yes, hostel accommodation is available and applications can be submitted through the student portal."
+Could you explain When is last date to apply?,admission,admission,1.0,5.73,True,,True,Application deadlines are announced for each intake. The most recent date can be viewed in the admission schedule.
+Could you explain transport fee??,transport,transport,1.0,5.51,True,,True,Transport fee depends on the selected route and is paid separately.
+Visitors in hostel,hostel,hostel,1.0,5.22,True,,True,Visitors are allowed during certain hours after registering at the security desk.
+May I know Is there any concession??,fees,fees,1.0,5.67,True,,True,Fee concessions or waivers may be offered based on merit or specific categories. You may be required to apply with supporting documents.
+What about management quota available?,admission,admission,1.0,5.48,True,,True,Limited seats may be available under special categories. Eligibility and process may differ.
+Could you explain semester fee?,fees,fees,1.0,5.47,True,,True,"Yes, fees are generally charged semester-wise and details are shared during enrollment."
+Could you explain Is ID card required for exam??,exam_dates,exam_dates,1.0,5.67,True,,True,"Yes, students must carry ID cards and hall tickets to enter the exam hall."
+Please tell me Average package.?,placements,placements,1.0,5.38,True,,True,The average package varies by course and hiring industry. Reports are usually published annually.
+May I know hostel wifi?,hostel,hostel,1.0,5.49,True,,True,Wi-Fi is available for students staying in the hostel. Speed and usage guidelines apply.
+Help me with Can I apply without exam.?,admission,admission,1.0,5.53,True,,True,Some courses allow direct admission based on merit. Check eligibility rules for your selected program.
+May I know Is fee refundable?,fees,fees,1.0,5.57,True,,True,Some part of the fee may be refundable depending on withdrawal timelines. Refund rules are listed in the policy section.
+I want to know Reschedule exam.,exam_dates,exam_dates,1.0,5.72,True,,True,Exam rescheduling is allowed under specific valid circumstances and requires an official request.
+May I know institution??,institution_info,institution_info,1.0,5.41,True,,True,The institution is known as XYZ.
+May I know institution name please?,institution_info,institution_info,1.0,5.42,True,,True,The institution name is XYZ.
+May I know XYZ institution name??,institution_info,institution_info,1.0,5.71,True,,True,The institution is commonly called XYZ.
+What about XYZ meaning please??,institution_info,institution_info,1.0,5.58,True,,True,XYZ means Technical School of Innovation.
+Can you tell me can I pay fees online??,fees,fees,1.0,5.8,True,,True,"Yes, online fee payment is available through the student portal."
+Help me with is offline payment available.,fees,fees,1.0,5.57,True,,True,Offline fee payment may be available through bank deposit or cheque at the finance office.
+do you accept card payment,fees,fees,1.0,5.43,True,,True,"Yes, the finance department accepts card payments for fee transactions."
+Can you tell me fee payment options?,fees,fees,1.0,5.61,True,,True,"Payment options include online banking, UPI, card, or direct submission depending on availability."
+May I know how to pay tuition fee??,fees,fees,1.0,5.55,True,,True,Tuition fees can be paid through the official online fee payment portal.
+What about how to pay course fee??,fees,fees,1.0,5.59,True,,True,Course fees should be paid online through your student login page.
+Please tell me can I pay fee in installments.,fees,fees,1.0,5.5,True,,True,Installment options may be available depending on university policy; contact finance office for eligibility.
+What about where to pay hostel fee??,fees,fees,1.0,5.53,True,,True,Hostel fees can be paid along with semester fees through the same online portal.
+What about bank transfer for fee??,fees,fees,1.0,5.64,True,,True,You may complete payment using bank transfer; ensure you upload the payment proof if required.
+What about fee payment receipt??,fees,fees,1.0,5.43,True,,True,Receipts are generated automatically after successful online payment and can be downloaded.
+Please tell me is late payment allowed.,fees,fees,1.0,5.39,True,,True,Late payment may be allowed with penalty charges; please check the fee policy.
+Help me with department fees.?,fees,fees,1.0,5.56,True,,True,Department fees vary based on the program and specialization.
+What about dept fees??,fees,fees,1.0,5.31,True,,True,Department fees depend on the course you are enrolled in.
+how much is department fee,fees,fees,1.0,5.4,True,,True,Department fee amounts may vary; please refer to your program's fee structure.
+May I know what is the dept fee?,fees,fees,1.0,5.43,True,,True,Department fees are listed in the official fee structure.
+What about department course fee??,fees,fees,1.0,5.38,True,,True,Course fees differ by department and program type.
+I want to know dept course fees.?,fees,fees,1.0,5.64,True,,True,Course fees for each department are provided in the fee brochure.
+I want to know professor details.,faculty_info,faculty_info,1.0,5.59,True,,True,"Some of our distinguished professors include Dr. Anjali Menon - PhD Computer Science, Prof. Daniel Thomas - M.Tech Engineering, and Dr. Meera Suresh - MBA and PhD Business Management."
+Can you tell me who are the professors??,faculty_info,faculty_info,1.0,5.68,True,,True,"The university faculty consists of experienced professors across departments including Dr. Anjali Menon (CS), Prof. Daniel Thomas (Engineering), and Dr. Meera Suresh (Business)."
+What about faculty list?,faculty_info,faculty_info,1.0,5.25,True,,True,"Key faculty members include Dr. Anjali Menon – Head of Computer Science, Prof. Daniel Thomas – Senior Engineering Faculty, and Dr. Meera Suresh – Director of Business Studies."
+Can you tell me professor contact??,faculty_info,faculty_info,1.0,5.55,True,,True,"You may contact professors through their official institutional email; for example, anjali.menon@xyz.edu, daniel.thomas@xyz.edu, and meera.suresh@xyz.edu."
+department professor names?,faculty_info,faculty_info,1.0,5.09,True,,True,"Each department has professors like Dr. Anjali Menon (CS Dept), Prof. Daniel Thomas (Engineering Dept), and Dr. Meera Suresh (Business Dept)."
+who teaches this course?,faculty_info,faculty_info,1.0,5.29,True,,True,"Courses are typically handled by department specialists; for example, AI courses are taught by Dr. Anjali Menon and Business Strategy by Dr. Meera Suresh."
+Help me with dean name.?,faculty_info,faculty_info,1.0,5.42,True,,True,The Academic Dean is Dr. Meera Suresh.
+Could you explain what qualifications are required for teachers??,faculty_info,faculty_info,1.0,5.85,True,,True,A minimum postgraduate degree along with teaching certification is usually required.
+Please tell me qualification needed for teachers.,faculty_info,faculty_info,1.0,5.68,True,,True,Teachers typically must have relevant degrees such as Master's or PhD depending on the subject.
+What about teacher qualification requirements??,faculty_info,faculty_info,1.0,5.43,True,,True,Qualification requirements differ by department; most require a Master's or higher.
+minimum qualification for professors,faculty_info,faculty_info,1.0,5.28,True,,True,Universities often require a PhD or equivalent research experience for professor roles.
+What about minimum qualification for teachers?,faculty_info,faculty_info,1.0,5.41,True,,True,A postgraduate degree and relevant training are required for teaching positions.
+Help me with qualification to become a teacher.,faculty_info,faculty_info,1.0,5.69,True,,True,"To become a university teacher, postgraduate education and subject specialization are required."
+What about uni name??,university_name,university_name,1.0,5.41,True,,True,The name of the university is XYZ University.
+I want to know name university.?,university_name,university_name,1.0,5.5,True,,True,The name of the university is XYZ University.
+Please tell me university name.,university_name,university_name,1.0,5.36,True,,True,The name of the university is XYZ University.
+what is the uni name?,university_name,university_name,1.0,5.51,True,,True,The name of the university is XYZ University.
+What about what's your uni name??,university_name,university_name,1.0,5.56,True,,True,The name of the university is XYZ University.
+Please tell me what is your university name.?,university_name,university_name,1.0,5.66,True,,True,The name of the university is XYZ University.
+Could you explain which university is this??,university_name,university_name,1.0,5.61,True,,True,This is XYZ University.
+Help me with good morning.?,greeting,greeting,1.0,5.3,True,,True,"Hi! Ask me about admissions, fees, hostel, placements, exams, scholarships, transport, or contact details."
+I want to know class timetable.,class_schedule,class_schedule,1.0,5.4,True,,True,You can view your class timetable in the student portal.
+I want to know lecture schedule.?,class_schedule,class_schedule,1.0,5.54,True,,True,Lecture schedules are published on the student portal in the timetable section.
+Help me with weekly timetable.?,class_schedule,class_schedule,1.0,5.32,True,,True,Weekly timetables are available on the student portal.
+where can i see my timetable?,class_schedule,class_schedule,1.0,5.55,True,,True,You can see your timetable in the student portal under Timetable/Class Schedule.
+I want to know when do classes start.,class_schedule,class_schedule,1.0,5.66,True,,True,Class start dates and schedules are announced before each semester on the student portal.
+Can you tell me timetable for this semester?,class_schedule,class_schedule,1.0,5.54,True,,True,Semester timetables are available in the student portal timetable section.
+Could you explain library card apply??,library_card,library_card,1.0,5.6,True,,True,You can apply for a library card at the library desk by submitting your student ID.
+Help me with replace library card.?,library_card,library_card,1.0,5.52,True,,True,Library card replacement can be requested at the library desk.
+May I know library membership??,library_card,library_card,1.0,5.43,True,,True,Library membership is activated when you register and collect your library card.
+May I know exam hall ticket?,exam_hall_ticket,exam_hall_ticket,1.0,5.61,True,,True,Hall tickets are usually available on the student portal before exams. Download and print it.
+Help me with how to download hall ticket.,exam_hall_ticket,exam_hall_ticket,1.0,5.57,True,,True,You can download your hall ticket from the student portal under Exams/Hall Ticket.
+Help me with hall ticket download.?,exam_hall_ticket,exam_hall_ticket,1.0,5.55,True,,True,Hall tickets can be downloaded from the student portal under the exams section.
+what is passing mark?,exam_passing,exam_passing,1.0,5.15,True,,True,Passing marks depend on the course rules. Check the exam regulations or course handbook.
+how to apply for revaluation?,revaluation,revaluation,1.0,5.56,True,,True,Revaluation requests can be submitted through the exam portal within the announced deadline.
+I want to know results announcement date.?,results,results,1.0,5.62,True,,True,Results are typically published within a few weeks after exams. Notifications are sent when available.
+What about when will results come??,results,results,1.0,5.41,True,,True,Results are usually released within a few weeks after exams. Check the student portal for updates.
+I want to know how to check my results.?,results,results,1.0,5.68,True,,True,You can check results in the student portal under Results.
+Help me with result recheck process.?,results,results,1.0,5.48,True,,True,Recheck/revaluation options are available via the student portal under Results.
+May I know semester results date?,results,results,1.0,5.35,True,,True,Semester result dates are announced after exams. Please check the portal for the latest update.
+May I know tell me a joke??,unknown,unknown,1.0,11.08,True,,True,"I can help with university-related questions such as admissions, fees, hostel, exams, placements, and scholarships."
+May I know who is messi??,unknown,unknown,1.0,11.12,True,,True,"I can help with university-related questions such as admissions, fees, hostel, exams, placements, and scholarships."
+Can you tell me list of departments?,departments,departments,1.0,5.68,True,,True,"We offer departments/programs such as CSE, ECE, Mechanical, Civil, EEE, and Management."
+What about available courses??,departments,departments,1.0,5.26,True,,True,"We offer courses/programs across departments like CSE, ECE, Mechanical, Civil, EEE, and Management."
+Please tell me branches in the college.?,departments,departments,1.0,5.52,True,,True,"Branches/departments available: CSE, ECE, Mechanical, Civil, EEE, Management."
+May I know courses offered?,departments,departments,1.0,5.47,True,,True,"Courses are offered under CSE, ECE, Mechanical, Civil, EEE, and Management departments."
+cse?,department_details,department_details,1.0,5.11,True,,True,"Computer Science Engineering (CSE) offers courses in programming, AI, data science, and software development."
+Could you explain mechanical??,department_details,department_details,1.0,5.22,True,,True,"Mechanical Engineering covers design, manufacturing, thermodynamics, and automation."
+Could you explain civil??,department_details,department_details,1.0,5.12,True,,True,"Civil Engineering focuses on construction, structural design, and infrastructure development."
+Please tell me management.?,department_details,department_details,1.0,5.23,True,,True,"Management studies include business administration, finance, marketing, and human resources."
+I want to know students.?,student_info,student_info,1.0,5.32,True,,True,"Students can access timetable, attendance, results, fees, and announcements through the student portal."
+Could you explain student portal?,student_info,student_info,1.0,5.26,True,,True,"The student portal provides access to timetable, attendance, exam details, results, and fee payments."
+What about hostel cost??,hostel,hostel,1.0,5.27,True,,True,Hostel cost depends on room type and services included. Check the hostel fee section for details.
+I want to know Do you accept international students.?,admission,admission,1.0,5.73,True,,True,"Yes, international applicants are welcome and may require a passport and visa documents during the process."
+Can you tell me When are exams scheduled?,exam_dates,exam_dates,1.0,5.59,True,,True,Exam schedules are announced before the start of each term and posted on the student portal.
+What about How to contact??,contact,contact,1.0,5.44,True,,True,"You can contact support via email, phone, or submitting a query through the help desk portal."
+May I know internship opportunities??,placements,placements,1.0,5.36,True,,True,Internships are encouraged and opportunities are shared through the placement portal.
+When do results come,exam_dates,exam_dates,1.0,5.35,True,,True,Results are typically published within a few weeks after exams. Notifications are sent when they are available.
+Can you tell me resume workshop??,placements,placements,1.0,5.49,True,,True,Training workshops are conducted to help students prepare resumes and improve interview skills.
+What about late fee charges?,library,library,1.0,5.27,True,,True,Late fees apply if books are returned after the due date. The charges are per day.
+Can you tell me CGPA for scholarship?,scholarship,scholarship,1.0,5.72,True,,True,Some scholarships require maintaining a minimum CGPA during the course of study.
+How can I apply for admission?,admission,admission,1.0,5.45,True,,True,You can apply online through the admission portal by submitting the application form and required documents.
+May I know What is the fee structure??,fees,fees,1.0,5.62,True,,True,The fee structure varies by program and semester. You can check the breakdown in the fee section of the student portal.
+Can you tell me Office timings?,contact,contact,1.0,5.66,True,,True,Office hours are typically standard weekdays. Check the website for updated timing.
+Could you explain Do international students pay more?,fees,fees,1.0,5.59,True,,True,"Yes, international students may have a different fee policy. Details are usually mentioned under international admissions."
+Do you provide placements?,placements,placements,1.0,5.3,True,,True,Placement assistance is provided through a dedicated placement cell that coordinates with companies.
+I want to know expense.?,fees,fees,1.0,5.29,True,,True,"Overall expenses depend on tuition, hostel, and materials. Budget guidelines are available for students."
+What about How to apply for scholarship?,scholarship,scholarship,1.0,5.41,True,,True,You can apply for scholarships during admission or through the scholarship section with the required documents.
+Could you explain How much is the course fee??,fees,fees,1.0,5.72,True,,True,Course fees depend on the type and duration of the program. You can check the estimated cost on the programs page.
+What about When is last date to apply?,admission,admission,1.0,5.67,True,,True,Application deadlines are announced for each intake. The most recent date can be viewed in the admission schedule.
+Please tell me bus service available.,transport,transport,1.0,5.25,True,,True,Transport services cover major routes and require registration at the start of term.
+What about Is there any concession??,fees,fees,1.0,5.52,True,,True,Fee concessions or waivers may be offered based on merit or specific categories. You may be required to apply with supporting documents.
+Can you tell me management quota available??,admission,admission,1.0,5.64,True,,True,Limited seats may be available under special categories. Eligibility and process may differ.
+What about semester fee?,fees,fees,1.0,5.22,True,,True,"Yes, fees are generally charged semester-wise and details are shared during enrollment."
+Help me with Is ID card required for exam.?,exam_dates,exam_dates,1.0,5.75,True,,True,"Yes, students must carry ID cards and hall tickets to enter the exam hall."
+Could you explain parking availability?,transport,transport,1.0,5.34,True,,True,Parking space is available for registered vehicles with a parking pass.
+May I know Average package??,placements,placements,1.0,5.31,True,,True,The average package varies by course and hiring industry. Reports are usually published annually.
+Help me with hostel wifi.?,hostel,hostel,1.0,5.43,True,,True,Wi-Fi is available for students staying in the hostel. Speed and usage guidelines apply.
+Please tell me How long is exam duration.?,exam_dates,exam_dates,1.0,5.59,True,,True,Most exams are around 2–3 hours depending on the course requirements.
+Please tell me library timing.,library,library,1.0,5.42,True,,True,The library operates during extended hours on weekdays and limited hours during weekends.
+Can you tell me what is the institution name??,institution_info,institution_info,1.0,5.72,True,,True,The institution name is XYZ.
+Could you explain name of institution??,institution_info,institution_info,1.0,5.53,True,,True,The institution name is XYZ .
+Can you tell me institution??,institution_info,institution_info,1.0,5.39,True,,True,The institution is known as XYZ.
+May I know institution name please??,institution_info,institution_info,1.0,5.41,True,,True,The institution name is XYZ.
+What about XYZ institution name??,institution_info,institution_info,1.0,5.62,True,,True,The institution is commonly called XYZ.
+Can you tell me how to pay semester fees??,fees,fees,1.0,5.67,True,,True,"You can pay your semester fees online through the student portal using UPI, net banking, or debit/credit card."
+Help me with how can I pay my fees.,fees,fees,1.0,5.74,True,,True,You can pay fees securely online through the student login portal.
+how to pay my sem fees?,fees,fees,1.0,5.67,True,,True,You can pay your semester fees through the online student portal using your preferred payment method.
+Please tell me is offline payment available.,fees,fees,1.0,5.58,True,,True,Offline fee payment may be available through bank deposit or cheque at the finance office.
+Could you explain fee payment options??,fees,fees,1.0,5.49,True,,True,"Payment options include online banking, UPI, card, or direct submission depending on availability."
+Please tell me how to pay tuition fee.?,fees,fees,1.0,5.67,True,,True,Tuition fees can be paid through the official online fee payment portal.
+Could you explain can I pay fee in installments??,fees,fees,1.0,5.35,True,,True,Installment options may be available depending on university policy; contact finance office for eligibility.
+Can you tell me where to pay hostel fee??,fees,fees,1.0,5.75,True,,True,Hostel fees can be paid along with semester fees through the same online portal.
+I want to know bank transfer for fee.,fees,fees,1.0,5.57,True,,True,You may complete payment using bank transfer; ensure you upload the payment proof if required.
+What about fees for department?,fees,fees,1.0,5.32,True,,True,Fees for a department depend on the chosen academic program.
+What about what is the dept fee?,fees,fees,1.0,5.45,True,,True,Department fees are listed in the official fee structure.
+Please tell me college professor name.,faculty_info,faculty_info,1.0,5.49,True,,True,"Our faculty includes highly qualified professionals such as Dr. Anjali Menon (Computer Science), Prof. Daniel Thomas (Engineering), and Dr. Meera Suresh (Management)."
+Help me with professor details.?,faculty_info,faculty_info,1.0,5.32,True,,True,"Some of our distinguished professors include Dr. Anjali Menon - PhD Computer Science, Prof. Daniel Thomas - M.Tech Engineering, and Dr. Meera Suresh - MBA and PhD Business Management."
+Could you explain teachers information?,faculty_info,faculty_info,1.0,5.34,True,,True,"Our teaching staff includes specialists such as Dr. Anjali Menon (AI & Data Science), Prof. Daniel Thomas (Mechanical & Robotics), and Dr. Meera Suresh (Business Strategy)."
+What about professor contact??,faculty_info,faculty_info,1.0,5.22,True,,True,"You may contact professors through their official institutional email; for example, anjali.menon@xyz.edu, daniel.thomas@xyz.edu, and meera.suresh@xyz.edu."
+I want to know department professor names.?,faculty_info,faculty_info,1.0,5.64,True,,True,"Each department has professors like Dr. Anjali Menon (CS Dept), Prof. Daniel Thomas (Engineering Dept), and Dr. Meera Suresh (Business Dept)."
+Please tell me staff details.,faculty_info,faculty_info,1.0,5.43,True,,True,"Administrative staff includes Mr. Salman Joseph (Registrar), Ms. Riya George (Finance Office), and Mr. Samuel Paul (Student Support)."
+who teaches this course,faculty_info,faculty_info,1.0,6.99,True,,True,"Courses are typically handled by department specialists; for example, AI courses are taught by Dr. Anjali Menon and Business Strategy by Dr. Meera Suresh."
+I want to know professors in computer science.?,faculty_info,faculty_info,1.0,5.57,True,,True,"The Computer Science department includes faculty like Dr. Anjali Menon (AI), Mr. Arjun Kumar (Networking), and Mrs. Leena Roy (Programming)."
+Could you explain HOD name?,faculty_info,faculty_info,1.0,5.54,True,,True,"The Head of Department is Dr. Anjali Menon for Computer Science, and Prof. Daniel Thomas for Engineering."
+Can you tell me principal name?,faculty_info,faculty_info,1.0,5.55,True,,True,The Principal of the institution is Dr. Naveen Radhakrishnan.
+What about dean name?,faculty_info,faculty_info,1.0,5.26,True,,True,The Academic Dean is Dr. Meera Suresh.
+Please tell me what qualifications are required for teachers.,faculty_info,faculty_info,1.0,5.73,True,,True,A minimum postgraduate degree along with teaching certification is usually required.
+What about qualification needed for teachers??,faculty_info,faculty_info,1.0,5.57,True,,True,Teachers typically must have relevant degrees such as Master's or PhD depending on the subject.
+Help me with minimum qualification for teachers.,faculty_info,faculty_info,1.0,5.66,True,,True,A postgraduate degree and relevant training are required for teaching positions.
+I want to know name.,university_name,university_name,1.0,5.42,True,,True,The name of the university is XYZ University.
+Help me with uni name.?,university_name,university_name,1.0,5.47,True,,True,The name of the university is XYZ University.
+What about name university?,university_name,university_name,1.0,5.39,True,,True,The name of the university is XYZ University.
+Help me with university name.,university_name,university_name,1.0,5.27,True,,True,The name of the university is XYZ University.
+Can you tell me what's your uni name??,university_name,university_name,1.0,5.28,True,,True,The name of the university is XYZ University.
+I want to know what is your university name.?,university_name,university_name,1.0,5.77,True,,True,The name of the university is XYZ University.
+Please tell me official name of university.?,university_name,university_name,1.0,5.6,True,,True,The official name of the university is XYZ University.
+Could you explain good evening??,greeting,greeting,1.0,5.46,True,,True,"Hi! Ask me about admissions, fees, hostel, placements, exams, scholarships, transport, or contact details."
+Please tell me class schedule.?,class_schedule,class_schedule,1.0,5.4,True,,True,Class schedules are available on the student portal under the timetable section.
+May I know where can i see my timetable?,class_schedule,class_schedule,1.0,5.75,True,,True,You can see your timetable in the student portal under Timetable/Class Schedule.
+Could you explain timetable for this semester??,class_schedule,class_schedule,1.0,5.81,True,,True,Semester timetables are available in the student portal timetable section.
+Help me with today class schedule.,class_schedule,class_schedule,1.0,5.33,True,,True,Please check the student portal timetable section for today’s class schedule.
+Please tell me how to get library card.,library_card,library_card,1.0,5.5,True,,True,Library cards are issued at the library counter after registration.
+Please tell me lost my library card.?,library_card,library_card,1.0,5.65,True,,True,You can request a replacement library card at the library counter.
+I want to know library membership.,library_card,library_card,1.0,5.48,True,,True,Library membership is activated when you register and collect your library card.
+I want to know passing marks.?,exam_passing,exam_passing,1.0,5.37,True,,True,Passing marks vary by course and are stated in the exam regulations.
+Please tell me revaluation process.?,revaluation,revaluation,1.0,5.73,True,,True,You can apply for revaluation via the student portal under Results/Revaluation.
+Could you explain when will results come?,results,results,1.0,5.45,True,,True,Results are usually released within a few weeks after exams. Check the student portal for updates.
+Help me with tell me a joke.?,unknown,unknown,1.0,10.9,True,,True,"I can help with university-related questions such as admissions, fees, hostel, exams, placements, and scholarships."
+Could you explain who is messi?,unknown,unknown,1.0,11.0,True,,True,"I can help with university-related questions such as admissions, fees, hostel, exams, placements, and scholarships."
+Can you tell me what departments are there?,departments,departments,1.0,5.8,True,,True,"We offer the following departments/programs: CSE, ECE, Mechanical, Civil, EEE, Management. Which one would you like details about?"
+Help me with list of departments.?,departments,departments,1.0,5.61,True,,True,"We offer departments/programs such as CSE, ECE, Mechanical, Civil, EEE, and Management."
+Help me with available courses.,departments,departments,1.0,5.27,True,,True,"We offer courses/programs across departments like CSE, ECE, Mechanical, Civil, EEE, and Management."
+What about what programs do you offer??,departments,departments,1.0,5.51,True,,True,"Programs offered include CSE, ECE, Mechanical, Civil, EEE, and Management."
+What about show all branches??,departments,departments,1.0,5.24,True,,True,"Branches available: CSE, ECE, Mechanical, Civil, EEE, Management."
+Please tell me courses offered.?,departments,departments,1.0,5.34,True,,True,"Courses are offered under CSE, ECE, Mechanical, Civil, EEE, and Management departments."
+May I know cse??,department_details,department_details,1.0,5.42,True,,True,"Computer Science Engineering (CSE) offers courses in programming, AI, data science, and software development."
+May I know mechanical?,department_details,department_details,1.0,5.34,True,,True,"Mechanical Engineering covers design, manufacturing, thermodynamics, and automation."
+Help me with civil.,department_details,department_details,1.0,5.26,True,,True,"Civil Engineering focuses on construction, structural design, and infrastructure development."
+May I know eee??,department_details,department_details,1.0,5.42,True,,True,"Electrical and Electronics Engineering covers power systems, control systems, and electrical machines."
+What about management?,department_details,department_details,1.0,5.17,True,,True,"Management studies include business administration, finance, marketing, and human resources."
+May I know student??,student_info,student_info,1.0,5.21,True,,True,"Students can access timetable, attendance, results, fees, and announcements through the student portal."
+May I know students??,student_info,student_info,1.0,5.23,True,,True,"Students can access timetable, attendance, results, fees, and announcements through the student portal."
+Can you tell me student services??,student_info,student_info,1.0,5.49,True,,True,"Student services include academic support, counseling, library services, and placement guidance."
+Could you explain hostel cost??,hostel,hostel,1.0,5.2,True,,True,Hostel cost depends on room type and services included. Check the hostel fee section for details.
+May I know Do you accept international students??,admission,admission,1.0,5.53,True,,True,"Yes, international applicants are welcome and may require a passport and visa documents during the process."
+May I know When are exams scheduled??,exam_dates,exam_dates,1.0,5.54,True,,True,Exam schedules are announced before the start of each term and posted on the student portal.
+Can you tell me What documents required??,admission,admission,1.0,5.6,True,,True,"You usually need ID, prior academic certificates, photos, and any other documents listed in the requirement section."
+Could you explain How to contact?,contact,contact,1.0,5.52,True,,True,"You can contact support via email, phone, or submitting a query through the help desk portal."
+Help me with internship opportunities.?,placements,placements,1.0,5.54,True,,True,Internships are encouraged and opportunities are shared through the placement portal.
+What about late fee charges??,library,library,1.0,5.37,True,,True,Late fees apply if books are returned after the due date. The charges are per day.
+Can you tell me What is the fee structure??,fees,fees,1.0,5.58,True,,True,The fee structure varies by program and semester. You can check the breakdown in the fee section of the student portal.
+What about Is scholarship available??,scholarship,scholarship,1.0,5.4,True,,True,"Scholarships are offered based on merit, special categories, or financial need. Applications may require supporting documents."
+Please tell me expense.,fees,fees,1.0,5.23,True,,True,"Overall expenses depend on tuition, hostel, and materials. Budget guidelines are available for students."
+I want to know How to apply for scholarship.,scholarship,scholarship,1.0,5.74,True,,True,You can apply for scholarships during admission or through the scholarship section with the required documents.
+Please tell me Is hostel available.?,hostel,hostel,1.0,5.38,True,,True,"Yes, hostel accommodation is available and applications can be submitted through the student portal."
+Could you explain transport fee?,transport,transport,1.0,5.48,True,,True,Transport fee depends on the selected route and is paid separately.
+Could you explain Visitors in hostel?,hostel,hostel,1.0,5.69,True,,True,Visitors are allowed during certain hours after registering at the security desk.
+Please tell me Is there any concession.,fees,fees,1.0,5.47,True,,True,Fee concessions or waivers may be offered based on merit or specific categories. You may be required to apply with supporting documents.
+Help me with semester fee.,fees,fees,1.0,5.39,True,,True,"Yes, fees are generally charged semester-wise and details are shared during enrollment."
+What about Is ID card required for exam??,exam_dates,exam_dates,1.0,5.44,True,,True,"Yes, students must carry ID cards and hall tickets to enter the exam hall."
+Could you explain Can I apply without exam?,admission,admission,1.0,5.78,True,,True,Some courses allow direct admission based on merit. Check eligibility rules for your selected program.
+Help me with Is fee refundable.?,fees,fees,1.0,5.56,True,,True,Some part of the fee may be refundable depending on withdrawal timelines. Refund rules are listed in the policy section.
+May I know Reschedule exam??,exam_dates,exam_dates,1.0,5.81,True,,True,Exam rescheduling is allowed under specific valid circumstances and requires an official request.
+Is food included,hostel,hostel,1.0,5.15,True,,True,Meals are provided under the hostel mess plan and are scheduled weekly.
+Can you tell me How long is exam duration?,exam_dates,exam_dates,1.0,5.65,True,,True,Most exams are around 2–3 hours depending on the course requirements.
+May I know library timing?,library,library,1.0,5.35,True,,True,The library operates during extended hours on weekdays and limited hours during weekends.
+Help me with phone number.,contact,contact,1.0,5.24,True,,True,Phone support is available during office hours. You can find the contact number on the contact us page.
+What about what is the institution name??,institution_info,institution_info,1.0,5.66,True,,True,The institution name is XYZ.
+What about name of institution?,institution_info,institution_info,1.0,5.49,True,,True,The institution name is XYZ .
+May I know name of the institution??,institution_info,institution_info,1.0,5.61,True,,True,The name of the institution is XYZ.
+Could you explain institution??,institution_info,institution_info,1.0,5.25,True,,True,The institution is known as XYZ.
+May I know XYZ institution name?,institution_info,institution_info,1.0,5.64,True,,True,The institution is commonly called XYZ.

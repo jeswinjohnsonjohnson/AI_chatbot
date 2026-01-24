@@ -20,7 +20,7 @@ from spellchecker import SpellChecker
 # export CHATBOT_CSV="/path/to/chatbot_university_dataset.csv"
 CSV_FILE = os.getenv(
     "CHATBOT_CSV",
-    "/Users/jeswinjohnson/Documents/AI_Project/chatbot_dataset_UPDATED.csv",
+    "/Users/jeswinjohnson/Documents/AI_Project/chatbot_dataset_1000_clean.csv",
 )
 
 # Thresholds (tune later if needed)
